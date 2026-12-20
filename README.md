@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-**Item browser for Koikatsu CharaStudio**　·　[Download 1.0.0](../../releases/latest)　·　[GPL-3.0](LICENSE)
+**Item browser for Koikatsu CharaStudio**　·　[Download 1.0.0](../../releases/latest)　·　[User guide](Manuals/English.txt)　·　[GPL-3.0](LICENSE)
 
 Find props across your installed MODs, preview them and place them in a scene. Browse by category, author or MOD, or build your own collections. Browsing and search work offline.
 

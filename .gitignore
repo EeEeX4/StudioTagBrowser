@@ -27,7 +27,12 @@
 # run_luna_10k.py is a machine-specific batch runner.
 !/validate_batch.py
 !/SearchAliases.txt
-!/使用说明.txt
+!/Manuals/
+/Manuals/*
+!/Manuals/English.txt
+!/Manuals/简体中文.txt
+!/Manuals/日本語.txt
+!/Manuals/한국어.txt
 !/TAGGING_RULES.md
 
 !/StudioTagAI/

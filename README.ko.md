@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어**
 
-**코이카츠 CharaStudio 아이템 브라우저**　·　[다운로드 1.0.0](../../releases/latest)　·　[GPL-3.0](LICENSE)
+**코이카츠 CharaStudio 아이템 브라우저**　·　[다운로드 1.0.0](../../releases/latest)　·　[사용 설명서](Manuals/한국어.txt)　·　[GPL-3.0](LICENSE)
 
 분류, 제작자 또는 MOD를 기준으로 소품을 찾고 미리 본 뒤 장면에 배치할 수 있습니다. 자주 쓰는 아이템은 직접 만든 분류에 모아 두세요. 탐색과 검색은 오프라인에서도 작동합니다.
 

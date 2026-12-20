@@ -1,0 +1,89 @@
+﻿StudioTagBrowser 1.0.0 • Koikatsu / CharaStudio
+User guide
+
+Quick start
+Press Ctrl+B or click TAG in the left toolbar. On first use, click 中文 to the left of Select and choose English. Your choice is saved. The web-based tag manager has its own language selector. Switching languages leaves item names, aliases, personal tags and search data intact.
+
+1. Install or upgrade
+
+Close Studio. Merge the BepInEx folder from the ZIP into your game directory. Install BepInEx 5, KKAPI and KK BepisPlugins separately, including Sideloader and ICSharpCode.SharpZipLib.dll. Update both BepInEx\plugins\StudioTagBrowser.dll and BepInEx\StudioTagAI, especially when upgrading from 0.29.2 or 0.29.3. Keep your personal files and settings.
+
+BepInEx\config\StudioTagBrowser.shared.xml contains 57,315 read-only annotations. Coverage depends on installed content. A local publication for the same item takes precedence. Personal primary categories still come first. Withdrawing a local publication exposes the shared entry again. Personal tags live in BepInEx\config\StudioTagBrowser.tags.xml. No extra thumbnail library is included. Use existing MOD images or generate previews locally.
+
+Allow Studio time to load. The browser gathers items over multiple frames and sorts the catalog in the background. If the count stays at zero, choose Tools → Refresh. Check BepInEx\LogOutput.log for “Sideloader studio lookup” and “Studio Tag Browser”. Older Sideloader builds without GetStudioResolveInfos have a fallback. If mappings are unavailable, check for duplicate Sideloader.dll files and update KK BepisPlugins. The native catalog remains accessible where possible, but new annotation snapshots are suspended to protect existing data.
+
+2. Find and place items
+
+• Drag the title or lower-right corner to move or resize the window. Drag the sidebar divider to change its width. Tools → Reset layout restores both windows, the sidebar and tile size. F1 opens plugin settings where available. You can change the shortcut or enable the floating launcher.
+• All, Favorites, Recent and Unsorted are shortcuts. Recent lists up to 40 placements in order. Use Types, Author, Mine or MOD, then filter the sidebar. Click + to expand. The category filter accepts Chinese and the current display language.
+• Ctrl+F focuses search. Search stays within the current scope. Click All to search the full catalog without losing the text. Enter applies the query immediately. Composition finishes before filtering. The last six positive searches can be reused as you type or delete.
+• Spaces mean all terms must match, possibly in different fields. Search names, translations, native categories, authors, MODs, GUIDs and tags. Try chair -wheel to exclude wheel. Exclusions work alone. A lone minus is ignored. victorian_bottle also matches Victorian Bottle.
+• Ctrl+click categories, authors or MODs to combine filters. A normal click changes scope and clears previous filters. Click × beside a filter to remove it, or × beside the search box to clear all conditions within the current scope.
+• Search & manage saves queries, recalls recent searches and filters for missing categories or previews. Use the top-right controls for size, MOD order, name order or Images first. The latter may show indexing progress. Click Cards to cycle cards, images and list.
+• Use the wheel or arrow keys to change pages. Type a page number and press Enter to jump. Click an item for details. Double-click or middle-click to place it, or right-click for actions. Hover for quick actions. Wide tiles also offer favorites, enlarged images and 3D.
+• Details dock by default. Arrows move between items. Overview links to the same MOD or author. Tags edits personal categories and terms. Preview controls angle and restoration. Source shows the original location and ID.
+• Back restores the previous scope, query, order, page and details, including after a same-MOD jump. Up to 32 jumps are stored. Paging, typing and changing combined filters do not create entries. After resizing, the browser tries to keep the item in view. Esc closes one layer at a time. Hiding Studio UI also hides the browser.
+
+Names and Chinese search
+• Original names always work. English ignores case. BH12 can match BH-12. Different resources sharing a slot have separate keys and favorites. Exact duplicates appear once. Older personal tags carry over to corresponding resources. External MCP tools should query current keys again.
+• Local translations come from KKAPI and an optional QuickAccessBox cache. Refresh after updating translations. An English/Japanese dictionary generates Chinese aliases locally. Browsing does not send images or request online translations.
+• Try 窗户, 饭团, 木质 桌子 or 沙发 -靠枕. Exact aliases and whole primary-category terms rank ahead of partial names. 沙发 does not return every item tagged 桌椅沙发. Select the category to see them all. Context can resolve Magazine as 弹匣 for firearms.
+• Known ordinary names preserve numbers, e.g. Desk Lamp 2 → 台灯2 and Window 06 → 窗户06. A reviewed alias can supply the title for a numbered name with a separator. Details and hover show the original. Codes such as BH-12, HMM-01 and C100 keep their titles. Reviewed descriptions, including older aliases for codes, become clickable tags. Try BH-12 人形机器人. Personal search terms do not replace these tags. Unreviewed suggestions stay inactive.
+• In Details → Tags, edit Chinese aliases or personal search terms. Check the translation and automatic aliases first. Separate terms with spaces or commas. Saving replaces automatic terms and restores the original title. Save an empty field to disable automatic terms. Restore auto reverses this. Names, source fields and tags remain searchable. Edit categories to correct wrong personal tags. Category changes recalculate automatic aliases while personal edits take priority.
+• Corrections are stored in BepInEx\config\StudioTagBrowser.aliases.xml. The previous file ends in .xml.previous. After external edits, refresh before editing again.
+
+3. Organize and edit in batches
+
+Drag cards or a selection to a category. A second personal primary category is skipped, but supplementary tags are retained. In Tags, keys 1–8 apply recent categories. Enable the next-item option to advance after saving.
+Create a custom category at bottom left, or use + beside the sidebar filter in small windows. The … menu adds children, renames, colors or deletes a category.
+
+Select supports clicks, box selection, Shift ranges, a page or all filtered results. Paging keeps the selection. Changing filters keeps only matching items. Leaving selection mode clears it. Add tags keeps existing tags. Remove clears the selected branch and descendants.
+With the pointer over the panel, Ctrl+Z undoes the last category edit. Another tag edit, a favorite change, refresh or restart invalidates undo. Deleting categories and rebuilding previews cannot be undone this way.
+Writes within about 200 ms are grouped. Wait for saving to finish before exiting. The last saved copy is StudioTagBrowser.tags.xml.previous. External changes suspend writing. Check the file, close dialogs and refresh. Keep separate backups.
+
+4. Previews and performance
+
+• Manual images take priority, followed by MOD images and local cache. If none exist, the browser tries a static render. Adjust the angle, rebuild or restore from Details. Cache location: BepInEx\cache\StudioTagBrowser.
+• Tools → Build previews scans the catalog. Pause or resume from the toolbar. Closing the browser leaves the job running. Pause first to stop it. Collapse the progress bar after completion. Background extraction and prefetch reduce delays. Large Unity loads, pixel readback and cleanup can still cause pauses. Angle edits reuse the model until you change items, close details or leave it idle for about 20 seconds.
+• Click the detail image or Enlarge. The existing preview appears first. After about 180 ms a 1024 × 1024 render begins. Switch between Original and HD to compare framing. Neither replaces the original or manual image. Zoom at the pointer with the wheel or use − / +. Left-drag when enlarged. Fit resets size and position.
+• View 3D opens a static model. Left-drag rotates, wheel zooms and right-drag pans after zooming. Reset restores the view. Rotation changes neither the thumbnail nor the scene. Close either viewer with Esc or ×. Missing meshes, particles, animations and scripted effects may be absent or incomplete.
+• Both viewers pause ordinary preview generation. Closing releases the large image. Reopening renders again. You can exit during archive reads. Uncompressed model bundles over 512 MiB are skipped. Private bundles unload after HD generation. 3D retains meshes and materials until closed. Shared assets are released when Unity and other users no longer hold references.
+
+Tools → Preferences (Settings in compact windows) → Apply. You can also use F1 or BepInEx\config\local.kk.studio.tagbrowser.cfg.
+• Relevance first is on by default for text queries in MOD order. Name matches lead and MOD order breaks ties. Explicit name or image sorting takes priority. Favorites first is off by default. Recent stays chronological. Dev search adds bundle paths, filenames, manifests, group, category and slot numbers and zipmod names.
+• Cache default: 1024 images. Presets range from 128 to 4096, or 64 to 4096 through F1. Visible items and details can temporarily exceed the cap. At 256 × 256, 512 images use about 128 MiB, 1024 about 256 MiB and 4096 about 1 GiB. Estimates cover textures only. Loading is on demand. Reducing the cap evicts older textures without deleting JPGs or manual images.
+• Auto-fill waits 250 ms by default. For a whole zipmod over 64 MiB, only existing images load automatically. Set the size limit to 0 for unlimited or disable auto-fill. Manual and batch generation remain available.
+
+5. New and updated items
+
+Restart Studio after installing MODs. Refresh only rescans content Studio has loaded. The first snapshot establishes a baseline. Later checks compare item identity, native location and bundle information. Uninstalling keeps review history for an identical reinstall.
+Bundle size and CRC are recorded in the background. A changed archive size or timestamp triggers checks of relevant ZIP entries. Shared bundles can flag several items together. Without an old CRC, identity, folder and size are used. A replacement with unchanged size and timestamp may go unnoticed.
+
+Right-click → Mark read, or use Overview. The new items, accessories and updated assets lists show unread entries only. Click the sidebar counts or Search & manage → Read all to clear alerts across the entire catalog, including hidden results.
+Tools → Preferences → New & updated offers Manual (default), On view and Restart. Restart clears previous alerts but keeps newly detected changes. Apply the selection, or cycle the mode immediately in Search & manage. Reading only clears alerts. It preserves tags, previews, favorites and review jobs. Keep BepInEx\cache\StudioTagBrowser.AI\catalog.xml.read with its catalog.
+
+6. Optional tag manager
+
+Setup and synchronization
+Install Python 3.10+ with python.exe and pythonw.exe on PATH. Open Tag center at bottom left or from Tools to synchronize the catalog and personal categories and open the browser. BepInEx\StudioTagAI\启动标注.cmd also starts the manager. Load snapshot reads the last export only.
+Use Analyze changes for regular items. For Maker accessories, filter Changed accessories, run Tag locally and check Review accessories. Filter by MOD or keyword, or select items and use New task. Each page holds 40 items. Selections span pages but reset on filter changes. Process up to 5,000 items per job. For an existing library choose All unanalyzed. Incremental processing skips personal aliases, manual corrections, rejected, published and queued items. Retry failed items separately. Check Results. Analysis only creates candidates.
+
+Models and privacy
+• The incremental preset uses DeepSeek V4.1 Flash via OpenCode Go, up to 16 simultaneous items. Supply a session key, OPENCODE_API_KEY or a local Reasonix configuration. Confirm the scope on start and resume. Cloud analysis can run alongside Studio.
+• Text permission covers original names, short asset names, folders, MOD names and related names. Vision permission also covers available previews, HD and group shots when needed. Local paths, model files, personal tag libraries and full scenes are excluded. No cloud job starts from ordinary browsing. Check costs and whether a local service forwards requests.
+• Built-in CPU inference needs llama.cpp and Qwen3-VL GGUF. Supply llama-server.exe, model.gguf and mmproj.gguf under BepInEx\StudioTagAI\runtime. The models and runtime are separate downloads. Change model and projector paths when creating a job. To use another trusted executable, quit the manager and edit server in BepInEx\config\StudioTagAI\settings.json.
+• For an OpenAI Chat Completions compatible API, configure text and vision endpoints, models and keys separately. Example: http://127.0.0.1:11434/v1. Vision needs inline images. Remote endpoints require HTTPS and per-job consent. Keys entered here are not saved. Local APIs can use filenames and up to four related items from the same MOD folder, including reviewed translations. Custom remote APIs omit that extra context.
+• Sound and identifiable parts use local rules first. Other items start with text. Uncertain results, conflicts or scores below the threshold (default 0.80) can trigger vision. Existing thresholds are preserved. Rules route items, and model confidence is self-reported. Check results manually. Existing tags are compared locally. Ordinary candidates have up to two Chinese terms. Codes keep original names.
+• For one regular MOD item, use Proper names to map the MOD and original name to a Chinese term for future analysis. Blank removes it. BepInEx\config\StudioTagAI\glossary.json only affects suggestions.
+• Local Qwen API first passes use no thinking. An optional single reasoning retry after vision requires Qwen in the model name and chat_template_kwargs.enable_thinking support. It defaults off and is unavailable in CPU mode. Missing images or uncertainty go to Needs review. Invalid responses go to Analysis failed.
+
+Review photos and jobs
+Select 1–500 uncertain items with missing images, small subjects or conflicting evidence. Request Generate HD with Studio idle in an empty scene. Multi-view helps with effects and details. Group shots combine 2–12 models per MOD folder with individual views. Rendering may cause brief pauses. Cancel in the manager or Tools. Unfinished captures resume on the next Studio start.
+The separate camera writes 640 × 640 JPEGs to BepInEx\cache\StudioTagBrowser.AI\hd. Oversized bundles and missing meshes are skipped. Usable HD images are preferred when vision is needed, otherwise existing images are used. Check materials and framing. This disk cache has no automatic cleanup and is separate from the thumbnail limit.
+Run inference after captures. Flash can reanalyze immediately. Built-in inference and custom APIs wait for Studio to exit. Reopening Studio interrupts managed local inference. External requests in flight can finish. Closing the browser tab does not pause a job. Use Pause and Resume queue after interruptions. The idle manager exits after 15 minutes without page requests.
+
+Review, publish and back up
+• Category conflicts block direct publication. Keep personal applies a single unambiguous personal primary category while retaining terms, themes, styles and review state. Undo from the retained list before further edits. Resolve multiple personal primary categories individually. Favorites and custom tags do not count. The manager and plugin share the categories.txt taxonomy. Upgrade them together.
+• Edit aliases or standard categories and save for review. Resolve uncertain items first. Approve & publish or Reject handles up to 500 selected items. Rejection keeps existing publications. Unpublish removes only selected AI content. Release history rolls back publication or withdrawal, newest overlapping batch first. Refresh in Studio or restart to apply. Publication writes to your local library.
+• Reviewed tags appear alongside personal tags. Personal aliases take priority. Edit AI categories in the manager. If publication fails, check permissions and file locks, then retry.
+• Quit the manager before backing up BepInEx\config\StudioTagAI (including review.sqlite), BepInEx\config\StudioTagBrowser.approved.xml and your personal XML files. The snapshot BepInEx\cache\StudioTagBrowser.AI\catalog.xml contains local MOD paths. Do not redistribute it.

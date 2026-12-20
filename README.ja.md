@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · **日本語** · [한국어](README.ko.md)
 
-**コイカツ！ CharaStudio 用アイテムブラウザー**　·　[ダウンロード 1.0.0](../../releases/latest)　·　[GPL-3.0](LICENSE)
+**コイカツ！ CharaStudio 用アイテムブラウザー**　·　[ダウンロード 1.0.0](../../releases/latest)　·　[使い方](Manuals/日本語.txt)　·　[GPL-3.0](LICENSE)
 
 分類・作者・MOD からアイテムを探し、プレビューを確認してシーンに配置できます。よく使う小物は自分で作成した分類にまとめられます。閲覧と検索はオフラインで利用できます。
 

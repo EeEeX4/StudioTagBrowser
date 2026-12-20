@@ -24,7 +24,10 @@ def main():
     sources = re.findall(r"'(\w+\.cs)'", script.split("$sources = @(", 1)[1].split(")", 1)[0])
     if main_cs.name not in sources or version.encode() not in dll.read_bytes():
         raise ValueError("Build StudioTagBrowser.dll for the current version first")
-    files = {n: ROOT / n for n in ("LICENSE", "CHANGELOG.md", "THIRD_PARTY_NOTICES.md", "使用说明.txt")}
+    files = {n: ROOT / n for n in ("LICENSE", "CHANGELOG.md", "THIRD_PARTY_NOTICES.md")}
+    for language in ("English", "简体中文", "日本語", "한국어"):
+        manual = f"Manuals/{language}.txt"
+        files[manual] = ROOT / manual
     files["BepInEx/plugins/StudioTagBrowser.dll"] = dll
     shared = ROOT / "distribution/StudioTagBrowser.shared.xml"
     files["BepInEx/config/StudioTagBrowser.shared.xml"] = shared

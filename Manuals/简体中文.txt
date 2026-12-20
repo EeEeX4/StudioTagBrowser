@@ -1,11 +1,8 @@
 ﻿Studio Tag Browser 1.0.0
 
-界面语言 / Language / 言語 / 언어
-中文　顶部多选左侧点击语言按钮，选择后自动保存。标注管理器在页顶单独设置。
-English   Click the language button next to Select. The tag manager has a separate selector in its header.
-日本語　上部の「選択」の左で言語を変更できます。タグ管理の表示言語はページ上部で個別に設定します。
-한국어　상단 선택 왼쪽에서 언어를 변경하세요. 태그 센터 언어는 페이지 상단에서 따로 설정합니다.
-Only interface labels change. Item names, aliases, personal tags and search data stay unchanged.
+快速开始
+按 Ctrl+B 或点击左侧 TAG 图标打开浏览器。在顶部“多选”左侧切换语言，选择后自动保存。
+标注管理器在页面顶部单独选择语言。切换界面语言不会改动道具名、别名、个人标签或搜索数据。
 
 Koikatsu / CharaStudio 工作室道具浏览器
 
