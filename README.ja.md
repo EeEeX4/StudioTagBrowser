@@ -4,6 +4,8 @@
 
 **コイカツ！ CharaStudio 用アイテムブラウザー**　·　[ダウンロード 1.0.0](../../releases/latest)　·　[使い方](Manuals/日本語.txt)　·　[GPL-3.0](LICENSE)
 
+> **主なビルド・テスト環境は KK です。KKS 版は試験対応のため、互換性は保証しません。** コイカツ！サンシャインでは KKS 版と KKSAPI、KKS BepisPlugins を使用してください。両版を混在させないでください。KK 用の共有データは KKS で一致する項目にのみ適用されます。
+
 分類・作者・MOD からアイテムを探し、プレビューを確認してシーンに配置できます。よく使う小物は自分で作成した分類にまとめられます。閲覧と検索はオフラインで利用できます。
 
 ![家具の一覧とサムネイル](docs/screenshots/browse-ja.png)
@@ -19,11 +21,11 @@
 
 ## 導入方法
 
-1. [BepInEx 5](https://github.com/BepInEx/BepInEx)、[KKAPI](https://github.com/IllusionMods/IllusionModdingAPI)、[KK BepisPlugins](https://github.com/IllusionMods/BepisPlugins)（Sideloader と SharpZipLib を含む）を導入します。
-2. スタジオを終了し、`StudioTagBrowser_v1.0.0.zip` を展開します。中の `BepInEx` フォルダーをゲームのルートフォルダーに統合します。
+1. [BepInEx 5](https://github.com/BepInEx/BepInEx)、[KKAPI / KKSAPI](https://github.com/IllusionMods/IllusionModdingAPI)、[KK / KKS BepisPlugins](https://github.com/IllusionMods/BepisPlugins)（Sideloader と SharpZipLib を含む）を導入します。
+2. スタジオを終了し、**KK** `StudioTagBrowser_KK_v1.0.0.zip` / **KKS** `StudioTagBrowser_KKS_v1.0.0.zip` を展開します。中の `BepInEx` フォルダーをゲームのルートフォルダーに統合します。
 3. CharaStudio を起動し、**Ctrl+B** または TAG アイコンで開きます。上部の「中文」から日本語に切り替えられます。タグ管理の言語は別途設定できます。
 
-ゲーム本体、MOD、前提プラグイン、追加サムネイル集は含まれません。既存の画像があれば利用できます。ビルドする場合は前提環境を用意した Windows 上で、ゲームのパスを指定して `.\build.ps1 -Game "D:\Koikatu"` を実行してください。
+ゲーム本体、MOD、前提プラグイン、追加サムネイル集は含まれません。既存の画像があれば利用できます。ビルドする場合は前提環境を用意した Windows 上で、ゲームのパスを指定して `.\build.ps1 -Target KK -Game "D:\Koikatu"` / `.\build.ps1 -Target KKS -Game "D:\KKS"` を実行してください。
 
 ## 操作
 

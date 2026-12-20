@@ -1,5 +1,11 @@
 # Changelog
 
+## KKS compatibility build
+
+- KK remains the primary development and test environment. KKS is experimental and compatibility is not guaranteed.
+- Build either game from the same sources with build.ps1 -Target KK or -Target KKS. Each game uses its own API, Sideloader, Unity and SharpZipLib assemblies.
+- Shared annotations require matching item identity. Coverage varies between games.
+
 ## 1.0.0
 
 First public release, based on the 0.31.0 baseline.

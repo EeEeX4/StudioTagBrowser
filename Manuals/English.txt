@@ -1,16 +1,20 @@
-﻿StudioTagBrowser 1.0.0 • Koikatsu / CharaStudio
+﻿StudioTagBrowser 1.0.0 • Koikatsu & Koikatsu Sunshine / CharaStudio
 User guide
+
+KK is the primary build and test environment. KKS support is experimental and compatibility is not guaranteed. For Koikatsu Sunshine, use the KKS build with KKSAPI and KKS BepisPlugins. Install only the build for your game. The shared annotations were prepared for KK and will cover only matching items in KKS.
+KK    → KKAPI + KK BepisPlugins
+KKS   → KKSAPI + KKS BepisPlugins
 
 Quick start
 Press Ctrl+B or click TAG in the left toolbar. On first use, click 中文 to the left of Select and choose English. Your choice is saved. The web-based tag manager has its own language selector. Switching languages leaves item names, aliases, personal tags and search data intact.
 
 1. Install or upgrade
 
-Close Studio. Merge the BepInEx folder from the ZIP into your game directory. Install BepInEx 5, KKAPI and KK BepisPlugins separately, including Sideloader and ICSharpCode.SharpZipLib.dll. Update both BepInEx\plugins\StudioTagBrowser.dll and BepInEx\StudioTagAI, especially when upgrading from 0.29.2 or 0.29.3. Keep your personal files and settings.
+Close Studio. Merge the BepInEx folder from the ZIP into your game directory. Install BepInEx 5, the corresponding API and BepisPlugins separately, including Sideloader and ICSharpCode.SharpZipLib.dll. Update both BepInEx\plugins\StudioTagBrowser.dll and BepInEx\StudioTagAI, especially when upgrading from 0.29.2 or 0.29.3. Keep your personal files and settings.
 
 BepInEx\config\StudioTagBrowser.shared.xml contains 57,315 read-only annotations. Coverage depends on installed content. A local publication for the same item takes precedence. Personal primary categories still come first. Withdrawing a local publication exposes the shared entry again. Personal tags live in BepInEx\config\StudioTagBrowser.tags.xml. No extra thumbnail library is included. Use existing MOD images or generate previews locally.
 
-Allow Studio time to load. The browser gathers items over multiple frames and sorts the catalog in the background. If the count stays at zero, choose Tools → Refresh. Check BepInEx\LogOutput.log for “Sideloader studio lookup” and “Studio Tag Browser”. Older Sideloader builds without GetStudioResolveInfos have a fallback. If mappings are unavailable, check for duplicate Sideloader.dll files and update KK BepisPlugins. The native catalog remains accessible where possible, but new annotation snapshots are suspended to protect existing data.
+Allow Studio time to load. The browser gathers items over multiple frames and sorts the catalog in the background. If the count stays at zero, choose Tools → Refresh. Check BepInEx\LogOutput.log for “Sideloader studio lookup” and “Studio Tag Browser”. Older Sideloader builds without GetStudioResolveInfos have a fallback. If mappings are unavailable, check for duplicate Sideloader.dll files and update KK / KKS BepisPlugins. The native catalog remains accessible where possible, but new annotation snapshots are suspended to protect existing data.
 
 2. Find and place items
 
@@ -26,7 +30,7 @@ Allow Studio time to load. The browser gathers items over multiple frames and so
 
 Names and Chinese search
 • Original names always work. English ignores case. BH12 can match BH-12. Different resources sharing a slot have separate keys and favorites. Exact duplicates appear once. Older personal tags carry over to corresponding resources. External MCP tools should query current keys again.
-• Local translations come from KKAPI and an optional QuickAccessBox cache. Refresh after updating translations. An English/Japanese dictionary generates Chinese aliases locally. Browsing does not send images or request online translations.
+• Local translations come from KKAPI / KKSAPI and an optional QuickAccessBox cache. Refresh after updating translations. An English/Japanese dictionary generates Chinese aliases locally. Browsing does not send images or request online translations.
 • Try 窗户, 饭团, 木质 桌子 or 沙发 -靠枕. Exact aliases and whole primary-category terms rank ahead of partial names. 沙发 does not return every item tagged 桌椅沙发. Select the category to see them all. Context can resolve Magazine as 弹匣 for firearms.
 • Known ordinary names preserve numbers, e.g. Desk Lamp 2 → 台灯2 and Window 06 → 窗户06. A reviewed alias can supply the title for a numbered name with a separator. Details and hover show the original. Codes such as BH-12, HMM-01 and C100 keep their titles. Reviewed descriptions, including older aliases for codes, become clickable tags. Try BH-12 人形机器人. Personal search terms do not replace these tags. Unreviewed suggestions stay inactive.
 • In Details → Tags, edit Chinese aliases or personal search terms. Check the translation and automatic aliases first. Separate terms with spaces or commas. Saving replaces automatic terms and restores the original title. Save an empty field to disable automatic terms. Restore auto reverses this. Names, source fields and tags remain searchable. Edit categories to correct wrong personal tags. Category changes recalculate automatic aliases while personal edits take priority.

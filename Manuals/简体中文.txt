@@ -1,22 +1,26 @@
 ﻿Studio Tag Browser 1.0.0
 
+本项目以 KK 为主要编译和测试环境。KKS 版为实验性适配，不保证兼容性。 恋活 Sunshine 请使用 KKS 版，并安装 KKSAPI 和 KKS BepisPlugins。两个版本请勿混装。共享标注基于 KK 制作，在 KKS 中仅对匹配的道具生效。
+KK    → KKAPI + KK BepisPlugins
+KKS   → KKSAPI + KKS BepisPlugins
+
 快速开始
 按 Ctrl+B 或点击左侧 TAG 图标打开浏览器。在顶部“多选”左侧切换语言，选择后自动保存。
 标注管理器在页面顶部单独选择语言。切换界面语言不会改动道具名、别名、个人标签或搜索数据。
 
-Koikatsu / CharaStudio 工作室道具浏览器
+Koikatsu & Koikatsu Sunshine / CharaStudio 工作室道具浏览器
 
 一、升级与安装
 
 关闭工作室，把配布包里的 BepInEx 文件夹解压到游戏根目录。
 更新 BepInEx\plugins\StudioTagBrowser.dll 和 BepInEx\StudioTagAI 管理器，保留原有配置和个人标签库。
-插件依赖 BepInEx 5、KKAPI、Sideloader 和随 BepisPlugins 提供的 ICSharpCode.SharpZipLib.dll。
+插件依赖 BepInEx 5、对应游戏的 API、Sideloader 和随 BepisPlugins 提供的 ICSharpCode.SharpZipLib.dll。
 配布包不含这些依赖。
 
 从 0.29.2 或 0.29.3 升级时请同时更新 DLL 和标注管理器。
 本版兼容缺少 GetStudioResolveInfos 的旧版 Sideloader。遇到目录为 0，请查看
 BepInEx\LogOutput.log 中的 Sideloader studio lookup 和 Studio Tag Browser 错误。
-若提示未提供道具映射，请检查 KK BepisPlugins 版本及是否有重复的 Sideloader.dll。
+若提示未提供道具映射，请检查 KK / KKS BepisPlugins 版本及是否有重复的 Sideloader.dll。
 无法映射来源时会保留原生目录，并暂停写入标注快照。
 
 个人标签存放在 BepInEx\config\StudioTagBrowser.tags.xml。
@@ -119,7 +123,7 @@ BepInEx\LogOutput.log 中的 Sideloader studio lookup 和 Studio Tag Browser 错
   输入 chair -wheel 可排除包含 wheel 的条目，也可以只输入排除词。单独的减号忽略。
   输入 victorian_bottle 可匹配名称中的 Victorian Bottle。空格分词允许不同词分别命中不同字段。
   输入“沙发”不会仅因“家具/桌椅沙发”标签而搜出整类道具。要看整类，直接选分类或搜“桌椅沙发”。
-  已有译名来自 KKAPI 可用的本地翻译和可选的 QuickAccessBox 翻译缓存。翻译更新后可在工具中刷新目录。
+  已有译名来自 KKAPI / KKSAPI 可用的本地翻译和可选的 QuickAccessBox 翻译缓存。翻译更新后可在工具中刷新目录。
   内置英日词库在建索引时生成中文别名。试搜“窗户”“饭团”“木质 桌子”“沙发 -靠枕”。
   标签帮助区分一词多义。比如热兵器类别的 Magazine 会匹配“弹匣”。不会在线翻译或上传图片。
 • 如译名或推断不准确，在道具详情的“标注”页点“编辑中文别名”或“编辑搜索词”。先看名称翻译和自动别名，再编辑自己的词。

@@ -13,7 +13,7 @@ StudioTagBrowser can read an existing local `KK_QuickAccessBox.cache` translatio
 | Project | Contribution |
 | --- | --- |
 | [BepInEx](https://github.com/BepInEx/BepInEx) | Plugin loader and configuration |
-| [KKAPI / Illusion Modding API](https://github.com/IllusionMods/IllusionModdingAPI) | Studio integration and translation support |
+| [KKAPI and KKSAPI / Illusion Modding API](https://github.com/IllusionMods/IllusionModdingAPI) | Studio integration and translation support |
 | [BepisPlugins](https://github.com/IllusionMods/BepisPlugins) | Sideloader and MOD resolution |
 | [SharpZipLib](https://github.com/icsharpcode/SharpZipLib) | Reading compressed resources |
 | [MessagePack for C#](https://github.com/Cysharp/MessagePack-CSharp) | Reading the optional translation cache |

@@ -52,7 +52,12 @@ def thumb_pack(path,mtime):
 
 def packed_preview(root,source,name):
     mods=next((d for d in source.parents if d.name.casefold()=='mods'),root.parent/'mods')
-    for path in (mods/'BasisAndShaders').glob('KK_QuickAccessBox_Thumbs_*.zipmod'):
+    # KKS packs can retain the KK prefix. Check known locations without
+    # walking a potentially huge mods tree for every preview request.
+    candidates = list((mods/'BasisAndShaders').glob('KK_QuickAccessBox_Thumbs_*.zipmod'))
+    candidates.extend((mods/'Sideloader Modpack - Basis And Shaders'/'KK_QuickAccessBox_Thumbs.zipmod',
+                       mods/'MOD'/'00独立包'/'KK_QuickAccessBox_BasicThumbs.zipmod'))
+    for path in candidates:
         try:
             z=thumb_pack(path,path.stat().st_mtime_ns)
             entry=z.getinfo(name)
@@ -82,7 +87,7 @@ def preview(row, root):
         except OSError:
             pass
     if not row["png"]: return
-    if 'thb_mods' in row['png'] or 'thumbs_stock' in row['png']:
+    if any(k in row['png'].lower() for k in ('thb_mods', 'thumbs_stock', 'abc_smol', 'stuthumb')):
         packed=packed_preview(root,source,row['png'].replace('\\','/'))
         if packed: return packed
     if source.suffix.lower() not in ('.zipmod','.zip'): return

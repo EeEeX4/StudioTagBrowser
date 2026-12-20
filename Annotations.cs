@@ -294,7 +294,7 @@ public sealed partial class StudioTagBrowser
                 else
                 {
                     file=Path.Combine(Path.Combine(Path.Combine(PhotoRoot,"views"),photoJob),id+"."+previews.SurveyLayout+".jpg");
-                    File.WriteAllBytes(file, ((UnityEngine.Texture2D)detail).EncodeToJPG(90));
+                    File.WriteAllBytes(file, GameCompatibility.Jpeg((UnityEngine.Texture2D)detail,90));
                 }
             }
             finally { ItemPreviews.ReleaseDetail(detail); }
@@ -328,7 +328,7 @@ public sealed partial class StudioTagBrowser
             UnityEngine.RenderTexture.active=target;
             cpu=new UnityEngine.Texture2D(side,side,UnityEngine.TextureFormat.RGB24,false,true);
             cpu.ReadPixels(new UnityEngine.Rect(0,0,side,side),0,0,false);
-            File.WriteAllBytes(tmp,cpu.EncodeToJPG(91));
+            File.WriteAllBytes(tmp,GameCompatibility.Jpeg(cpu,91));
             if (File.Exists(file)) File.Replace(tmp,file,null);
             else File.Move(tmp,file);
         }

@@ -801,7 +801,7 @@ public sealed partial class StudioTagBrowser : BaseUnityPlugin
         }
 
         ReadLabels();
-        Logger.LogInfo("Ready. Use the left toolbar button or shortcut to open Studio Tag Browser.");
+        Logger.LogInfo(GameCompatibility.Name + " ready. Use the left toolbar button or shortcut to open Studio Tag Browser.");
     }
 
     void ReadLabels()

@@ -110,13 +110,13 @@ internal sealed class PreviewSource
                 using (var output = new FileStream(temp, FileMode.CreateNew, FileAccess.Write, FileShare.None))
                 {
                     long remaining = entry.Size;
-                    var crc = new ICSharpCode.SharpZipLib.Checksums.Crc32();
+                    var crc = new GameCompatibility.Checksum();
                     while (remaining > 0)
                     {
                         if (cancelled) return;
                         int read = input.Read(buffer, 0, (int)Math.Min(remaining, buffer.Length));
                         if (read == 0) throw new EndOfStreamException();
-                        crc.Update(buffer, 0, read);
+                        crc.Update(buffer, read);
                         output.Write(buffer, 0, read);
                         remaining -= read;
                         if (highDetail) percent = (int)((entry.Size - remaining) * 100L / entry.Size);

@@ -818,10 +818,9 @@ sealed partial class ItemPreviews
 
     static LoadedAssetBundle LoadedNativeBundle(Studio.Info.ItemLoadInfo asset)
     {
-        string error;
         try
         {
-            return AssetBundleManager.GetLoadedAssetBundle(asset.bundlePath, out error,
+            return GameCompatibility.Lookup(asset.bundlePath,
                 AssetBundleCheck.IsSimulation ? null : asset.manifest);
         }
         catch (KeyNotFoundException) { return null; }
@@ -906,7 +905,7 @@ sealed partial class ItemPreviews
             ReleaseHeldBundle();
 
         var before = LoadedNativeBundle(asset);
-        uint references = before == null ? 0 : before.m_ReferencedCount;
+        uint references = GameCompatibility.References(before);
         LoadedAssetBundle after = null;
         AssetBundle owned = null;
         bool shared = false;
@@ -959,7 +958,7 @@ sealed partial class ItemPreviews
             if (highDetail && shared) EndModelLoad();
             // Sideloader can satisfy the request without incrementing the native bundle refcount.
             // Release only a single observed acquisition and keep scene-owned assets intact.
-            if (after != null && after.m_ReferencedCount == references + 1 &&
+            if (after != null && GameCompatibility.References(after) == references + 1 &&
                 (before == null || Object.ReferenceEquals(before, after)))
             {
                 if (mode == Mode.Batch && !heldBundleOwned)
