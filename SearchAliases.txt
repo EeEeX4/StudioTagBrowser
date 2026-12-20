@@ -1,0 +1,67 @@
+# Left side contains English tokens, phrases joined with _, or Japanese terms.
+# Entries separated by spaces. Alternatives use | and Chinese aliases use commas.
+# Furniture and interior
+アイスクリームバー|アイスバー|アイス=冰品,冰棒 chair|chairs|チェアー|チェア|椅子|いす|イス=椅子,座椅 armchair|armchairs=扶手椅,椅子 wheelchair|wheelchairs|車椅子=轮椅,椅子 stool|stools|スツール=凳子,板凳 barstool|bar_stool=高脚凳,吧椅 bench|benches|ベンチ=长椅,椅子 recliner=躺椅,椅子
+sofa|sofas|couch|couches|settee|ソファー|ソファ=沙发 loveseat=双人沙发 sofa_bed=沙发床 sofa_chair=沙发椅
+table|tables|テーブル|ちゃぶ台=桌子 desk|desks|デスク|コーナー机|折り畳み用机|木の机|机上=书桌,桌子 coffee_table|coffeetable=茶几,咖啡桌 dining_table|diningtable=餐桌 side_table=边桌 bedside_table|nightstand|night_stand|bedside_cabinet=床头柜 こたつ=暖桌,被炉 counter|カウンター=柜台
+bed|beds|ベッド|寝台=床,床铺 double_bed=双人床 single_bed=单人床 bunk_bed=双层床 mattress|マットレス=床垫 pillow|pillows|ピロー|枕=枕头,靠枕 抱き枕=抱枕 cushion|cushions|クッション=坐垫,靠垫 blanket|毛布=毯子 quilt|布団|ふとん=被子,被褥
+shelf|shelves|shelving|棚=架子,置物架 bookshelf|bookshelfs|bookshelves|bookcase|bookcases|book_shelf|book_case|本棚|書棚=书架,书柜 cabinet|cabinets|キャビネット=柜子 wardrobe|closet|クローゼット|洋服箪笥=衣柜 locker|lockers|ロッカー=储物柜 drawer|drawers|引き出し=抽屉 dresser=梳妆台 rack|racks|収納ラック=架子 hanger|hangers|ハンガー=衣架
+window|windows|窓|ウィンドウ=窗户,窗子 curtain|curtains|カーテン=窗帘 blinds|ブラインド=百叶窗 curtain_rail=窗帘杆 mirror|mirrors|ミラー|鏡=镜子 carpet|rug|rugs|絨毯|カーペット=地毯 mat|マット=垫子
+lamp|lamps|ランプ=灯具,灯 台灯|table_lamp|desk_lamp|desklamp|デスクライト=台灯 streetlight|streetlamp|street_lamp|street_light|街灯|街路灯=路灯 floor_lamp=落地灯 lantern|lanterns|ランタン|提灯=灯笼 chandelier|chandeliers|シャンデリア=吊灯 lightbulb|light_bulb|bulb|電球=灯泡 flashlight|懐中電灯=手电筒 candle|candles|キャンドル|ろうそく=蜡烛 neon|ネオン=霓虹灯
+bathtub|bath_tub|浴槽|湯船|お風呂=浴缸 shower|シャワー=淋浴,花洒 sink|洗面台=洗手池,水槽 faucet|蛇口=水龙头 toilet|トイレ|便器=马桶,厕所 towel|towels|タオル=毛巾 soap|石鹸=肥皂 toothbrush|歯ブラシ=牙刷 bathtub_room|bathroom|浴室|風呂場|シャワー室=浴室
+# Architecture, interior and scenes
+wall|walls|壁=墙壁,墙体 brick|bricks|レンガ|煉瓦=砖块 brick_wall=砖墙 stone_wall|石壁=石墙 floor|flooring|床板|フロア=地板,地面 ceiling|天井=天花板 roof|rooftop|屋根=屋顶 tile|tiles|タイル=瓷砖
+door|doors|doorway|ドア|扉=门,房门 gate|gates|門=大门 fence|fences|フェンス|柵=围栏,栅栏 railing|railings|banister|guardrail|ガードレール|手すり=栏杆,扶手 stairs|stair|staircase|stairway|階段=楼梯,台阶 ladder|はしご|梯子=梯子
+pillar|pillars|column|columns|柱=柱子 arch|archway|アーチ=拱门 beam_structure=横梁 partition|パーテーション|仕切り=隔断 hall|ホール=大厅 corridor|hallway|廊下=走廊,过道 balcony|ベランダ=阳台 bridge|bridges|橋=桥梁 tunnel|トンネル=隧道
+road|roads|道路=道路,公路 street|streets|通り=街道 pavement|sidewalk|歩道=人行道 traffic|交通=交通 traffic_light|信号機=红绿灯,信号灯 sign|signs|signboard|看板=标牌,招牌 billboard=广告牌 poster|ポスター=海报
+building|buildings|ビル街|建物=建筑,楼房 house|houses|ハウス|住宅=房屋,房子 home=住宅 apartment|アパート|マンション=公寓 castle|城堡=城堡 tower|タワー=塔楼 shrine|神社=神社 temple|寺院=寺庙 church|教会=教堂 ruins|遺跡=废墟,遗迹
+room|rooms|ルーム|部屋=房间 bedroom|bed_room|寝室=卧室 living_room|livingroom|リビング|居間=客厅 dining_room|食堂=餐厅 kitchen|キッチン|台所=厨房 office|オフィス|事務室=办公室 library|図書館|図書室=图书馆,图书室 classroom|class_room|教室=教室 school|学校|学園=学校,校园 infirmary|保健室=医务室 hospital|病院=医院
+shop|store|ショップ|店舗=商店 supermarket|スーパー=超市 mall=商场 cafe|カフェ|喫茶店=咖啡厅,咖啡馆 restaurant|レストラン=餐厅 hotel|ホテル=酒店 prison|牢屋=监狱 stage|ステージ|舞台=舞台 park|公園=公园 amusement_park|遊園地=游乐园 beach|ビーチ|砂浜=海滩,沙滩 swimming_pool|プール=游泳池 japanese|和風=日式,和风 tatami|畳敷き|和室=榻榻米,和室
+# Natural scenery
+plant|plants|植物=植物 potted_plant|盆栽|鉢植え=盆栽 flowerpot|planter|植木鉢=花盆 vase|vases|花瓶=花瓶 flower|flowers|フラワー|花束=花朵,鲜花 bouquet|ブーケ=花束,捧花 rose|roses|バラの花|薔薇=玫瑰 sunflower|ひまわり=向日葵 sakura|桜|cherry_blossom=樱花
+tree|trees|ツリー|樹木=树木,树 pine_tree=松树 palm_tree|ヤシの木=椰子树,棕榈树 maple|カエデ=枫树 leaf|leaves|foliage|枝葉=树叶 bush|bushes|shrub=灌木 grass|grassland|草原|芝生=草地,草丛 weeds|雑草=杂草 moss|苔=苔藓 branch|branches=树枝 wood|wooden|木製|木造=木质,木制 log|logs=原木 forest|森林|森=森林,树林 garden|庭園=花园 mushroom|mushrooms|きのこ=蘑菇
+rock|rocks|boulder|stone|stones|岩石|岩=岩石,石头 pebble|pebbles=鹅卵石 ground|terrain|地形=地面,地形 dirt|soil=泥土 sand|砂地=沙子,沙地 desert|砂漠=沙漠 mountain|mountains|山脈=山脉,山峰 cliff=悬崖 cave|洞窟=洞穴 island|島=岛屿 coral|サンゴ=珊瑚
+sea|ocean|海洋=海洋 river|河川=河流 lake=湖泊 waterfall|滝=瀑布 wave|waves|波浪=波浪 water|ウォーター=水,水面 sky|skybox|スカイ=天空 cloud|clouds|雲=云朵 sun|太陽=太阳 moon|ムーン|月亮=月亮 crescent|三日月=月牙 star|stars|星空=星星 sunset|夕焼け|夕景=夕阳,黄昏 night|夜景=夜晚,夜景 rain|雨粒|降雨=下雨,雨水 snow|雪片|降雪=雪,下雪 ice|氷=冰,冰块 frost=冰霜 fog|mist|霧=雾气,薄雾 rainbow|虹色=彩虹
+# Containers and small props
+box|boxes|ボックス|箱=盒子,箱子 crate|crates|木箱=木箱,板条箱,箱子 carton|段ボール|ダンボール=纸箱,箱子 container|containers=容器 bucket|バケツ=水桶 basket|かご=篮子 suitcase|suitcases|luggage|スーツケース=行李箱,箱子 bag|bags|バッグ|鞄=包,提包 backpack|リュックサック=背包,书包 pouch|ポーチ=小包 wallet|財布=钱包
+trashcan|dustbin|trash_can|garbage_can|ゴミ箱|ごみ箱=垃圾桶 bin_bag=垃圾袋 trash|garbage=垃圾 key|keys|鍵=钥匙 lock|padlock=锁头 coin|coins|コイン=硬币 money|cash|お金=金钱,钞票 gift|present|プレゼント=礼物,礼盒 umbrella|parasol|パラソル|傘=雨伞,遮阳伞 watch|腕時計=手表 clock|時計=时钟,钟表 hourglass|砂時計=沙漏
+book|books|書籍=书籍,书本 notebook|ノート=笔记本 paper|papers|用紙=纸张 newspaper|新聞=报纸 pencil|鉛筆=铅笔 pen|ボールペン=笔,圆珠笔 eraser|消しゴム=橡皮擦 scissors|はさみ=剪刀 ruler|定規=尺子 binder|バインダー=活页夹 chalk|チョーク=粉笔 blackboard|黒板=黑板 whiteboard|ホワイトボード=白板 calendar|カレンダー=日历 painting|paintings|絵画=画作,绘画 statue|statues|sculpture|彫像=雕像,雕塑 picture_frame|photo_frame=相框
+tool|tools|工具=工具 hammer|ハンマー=锤子 wrench|spanner=扳手 drill|ドリル=钻头 screwdriver=螺丝刀 nail_tool=钉子 chain|chains|鎖=链条,锁链 rope|ropes|ロープ=绳子 cable|cables=电缆,线缆 wire|wires=电线 pipe|pipes|パイプ=管道,管子 tube|チューブ=管子,软管 spring_coil=弹簧 hook|hooks=挂钩 shovel|スコップ=铲子 broom|ほうき=扫帚
+# Appliances
+computer|pc|パソコン|ＰＣ=电脑,计算机 laptop|ノートＰＣ|ノートパソコン=笔记本电脑,电脑 monitor|モニター=显示器,屏幕 screen|スクリーン=屏幕 keyboard|キーボード=键盘 camera|カメラ=相机,摄像机 phone|smartphone|cellphone|mobile_phone|スマホ|スマートフォン|携帯電話=手机,电话 telephone|電話=电话 tv|television|テレビ=电视机 radio|ラジオ=收音机
+speaker|speakers|スピーカー=音箱,喇叭 headset|headphones|イヤホン|ヘッドホン=耳机 microphone|mic|マイク=麦克风,话筒 printer|プリンター=打印机 controller|コントローラー=控制器,手柄 remote|リモコン=遥控器 socket|コンセント=插座 switch|スイッチ=开关
+fridge|refrigerator|冷蔵庫=冰箱 oven|オーブン=烤箱 microwave|電子レンジ=微波炉 stove|コンロ=炉灶 washing_machine|洗濯機=洗衣机 air_conditioner|aircon|エアコン=空调 electric_fan|扇風機|サーキュレーター=风扇,电扇
+# Weapons and vehicles
+weapon|weapons|武器=武器 sword|swords|blade|ソード|剣=剑,刀剑 greatsword|great_sword|大剣=大剑 longsword=长剑 shortsword=短剑 saber|sabre|サーベル=军刀,佩剑 katana|日本刀=武士刀,太刀 knife|knives|ナイフ=刀,小刀 dagger|ダガー=匕首,短剑 axe|ax|斧=斧头 scythe|鎌=镰刀 spear|lance|槍=长矛,长枪 halberd=戟 mace=钉锤 staff|杖=法杖 wand=魔杖,法杖 crossbow|ボウガン=弩,弓弩 arrow|arrows|矢印=箭,箭头 quiver=箭袋 shield|shields|盾|シールド=盾牌,护盾 armor|armour|装甲|鎧=盔甲,护甲 helmet|ヘルメット|兜=头盔
+gun|guns|銃=枪,枪械 handgun|pistol|pistols|拳銃|ピストル|ハンドガン=手枪 revolver|リボルバー=左轮手枪 rifle|rifles|ライフル=步枪 sniper_rifle=狙击枪 assault_rifle=突击步枪 shotgun|ショットガン=霰弹枪,散弹枪 smg|submachine_gun=冲锋枪 machine_gun|machinegun|機関銃=机枪 cannon|砲台=大炮,火炮 turret=炮塔 bullet|bullets|銃弾=子弹 ammo|ammunition=弹药 projectile=射弹,投射物 missile|ミサイル=导弹 rocket|ロケット=火箭 grenade|手榴弾=手榴弹 bomb|爆弾=炸弹 silencer|suppressor=消音器 scope|スコープ=瞄准镜
+car|cars|automobile|自動車|乗用車=汽车,轿车 taxi|タクシー=出租车,汽车 vehicle|vehicles|車両=车辆,载具 van|バン車=面包车 bus=公交车,巴士 truck|trucks|トラック=卡车,货车 ambulance|救急車=救护车 train|trains|列車|電車=火车,列车 railway|railroad|線路=铁路,铁轨 station|駅舎=车站 subway|地下鉄=地铁 bike|bicycle|自転車=自行车 motorcycle|motorbike|バイク=摩托车 wheel|wheels|車輪=车轮 tire|tyre|タイヤ=轮胎
+airplane|aircraft|aeroplane|飛行機=飞机 helicopter|ヘリコプター=直升机,飞机 drone|ドローン=无人机 jet_fighter|戦闘機=战斗机,飞机 ship|ships|船舶=船,舰船 boat|boats|ボート=小船,船只 submarine|潜水艦=潜艇 spaceship|宇宙船=飞船,太空船 戦車=坦克 gas_tank=储气罐 water_tank=水箱 fish_tank|aquarium|水槽=鱼缸
+# VFX, manga and construction aids
+effect|effects|fx|vfx|エフェクト|効果=特效,效果 particle|particles|パーティクル=粒子,粒子特效 spark|sparks|火花=火花 sparkle|sparkles|キラキラ=闪光 dust|ほこり=灰尘 smoke|煙=烟雾 steam|湯気=蒸汽 explosion|explosions|爆発=爆炸 blast=爆破 impact|hit|衝撃=冲击,打击 shockwave|衝撃波=冲击波 fire|flame|flames|炎=火焰 lightning|thunderbolt|稲妻|雷撃=闪电,雷电 thunder=雷电 tornado|竜巻=龙卷风 wind|突風=风,气流 splash|水しぶき=水花 droplet|水滴=水滴 bubble|bubbles|泡沫=气泡
+light|lights|ライト=灯光 lighting=照明 glow|発光=发光,光效 halo|光輪=光环,光圈 aura|オーラ=光环,气场 ray|rays|光線=光线 beam|ビーム=光束 laser|レーザー=激光 lens_flare|flare|レンズフレア=镜头光晕,光效 shadow|影あり=阴影 magic|魔法=魔法,魔术 magic_circle|魔法陣=魔法阵 elemental=元素 crystal|水晶=水晶 energy|エネルギー=能量 portal=传送门
+text|letters|文字|テキスト=文字,文本 comic|manga|漫画=漫画,漫符 speech_bubble|吹き出し|吹出し|フキダシ=对话框,气泡框,漫画 symbol|symbols|記号=符号 heart|hearts|ハート=爱心,心形 music|音楽=音乐 note_music|音符=音符 speedline|speed_line|集中線|効果線=速度线,漫画线 line|lines|ライン=线条,线段 grid|グリッド=网格
+circle|circles|円形|サークル=圆圈,圆形 ring|リング=圆环 sphere|球体|スフィア=球体 ball|ボール=球,球体 cube|キューブ|立方体=立方体,方块 block|blocks|ブロック=方块,砖块 square|四角|正方形=方形,正方形 rectangle|長方形=长方形,矩形 triangle|三角=三角形 cylinder|円柱=圆柱,圆柱体 cone|円錐=圆锥 torus=圆环体 oval|楕円=椭圆 pyramid=金字塔 map|マップ=地图,场景 asphalt|アスファルト=沥青 アスファルト床|タイル床|石床|木の床=地板,地面
+# Food and utensils
+food|食べ物=食物,食品 drink|drinks|飲み物=饮料,饮品 beer|ビール=啤酒 wine|ワイン=葡萄酒,红酒 liquor|日本酒=酒,酒水 coffee|コーヒー=咖啡 tea|お茶|紅茶=茶,茶水 juice|ジュース=果汁 soda=汽水 milk|牛乳|ミルク=牛奶
+bottle|bottles|ボトル|瓶=瓶子,瓶罐 can_drink|缶=易拉罐 cup|cups|カップ|コップ=杯子,水杯 mug|マグカップ=马克杯,杯子 teacup|ティーカップ=茶杯,杯子 teapot|急須=茶壶 kettle|やかん=水壶 plate|plates|皿=盘子 bowl|茶碗|丼=碗,饭碗 tray|トレー=托盘 spoon|スプーン=勺子 fork|フォーク=叉子 chopsticks|箸=筷子 frying_pan|フライパン=平底锅
+cake|cakes|ケーキ=蛋糕 chocolate|チョコレート|チョコ=巧克力 candy|キャンディ=糖果 cookie|cookies|クッキー=饼干 ice_cream|icecream|アイスクリーム=冰淇淋 bread|食パン|パン=面包 rice_ball|onigiri|おにぎり=饭团 rice|ご飯=米饭 sushi|寿司=寿司 ramen|ラーメン=拉面 noodles|麺=面条 sandwich|サンドイッチ=三明治 burger|hamburger|ハンバーガー=汉堡 pizza|ピザ=披萨 egg|卵=鸡蛋 meat|肉類=肉类 steak=牛排
+fruit|果物=水果 apple|リンゴ|りんご=苹果 orange_fruit|みかん=橘子 lemon|レモン=柠檬 banana|バナナ=香蕉 strawberry|いちご|苺=草莓 watermelon|スイカ=西瓜 tomato|トマト=番茄,西红柿 carrot|にんじん=胡萝卜 salt|食塩=食盐 sugar|砂糖=白糖
+# Characters and accessories
+character|characters|キャラ=角色,人物 mob|モブ=路人,群众 npc=路人 robot|ロボット=机器人 mecha|メカ=机甲 alien|宇宙人=外星人 monster|モンスター=怪物 dragon|ドラゴン|竜=龙,巨龙 angel|天使=天使 demon|悪魔=恶魔 ghost|幽霊=幽灵 skull|頭蓋骨=头骨,骷髅 skeleton|骸骨=骷髅,骨架 bone|bones=骨头 wing|wings|翼|ウィング=翅膀,羽翼 feather|feathers|羽根=羽毛 tail|尻尾|しっぽ=尾巴 horn|horns|ツノ=犄角,兽角
+cat|cats|ネコ|ねこ|猫=猫咪 dog|dogs|犬=小狗 horse|horses|馬=马匹 bird|birds|小鳥=小鸟 butterfly|蝶々=蝴蝶 fish|魚=鱼类 rabbit|うさぎ=兔子 bear|クマ=熊 teddy_bear=泰迪熊 doll|人形=玩偶,娃娃 plush|plushie|ぬいぐるみ=毛绒玩具 petal|petals|花びら=花瓣
+hat|hats|帽子|ハット=帽子 cap|キャップ=帽子,鸭舌帽 glasses|eyeglasses|メガネ|眼鏡=眼镜 sunglasses|サングラス=墨镜,眼镜 goggles|ゴーグル=护目镜 mask|マスク|仮面=面具,面罩 glove|gloves|手袋=手套 crown|王冠=皇冠,王冠 付け毛|wig|かつら=假发 hair|髪=头发 hairpin|髪飾り=发饰,发夹 necklace|ネックレス=项链 earrings|earring|ピアス=耳环 collar|首輪=项圈 ribbon|リボン=丝带,缎带 bow_tie|蝶ネクタイ=领结,蝴蝶结
+dress|ドレス=连衣裙,礼服 skirt|スカート=裙子 shirt|シャツ|トップス=上衣,衬衫 jacket|ジャケット=夹克,外套 coat|コート=外套,大衣 pants|trousers|ズボン|ボトムス=裤子 shoe|shoes|靴=鞋子 boot|boots|ブーツ=靴子 sock|socks|靴下=袜子 scarf|マフラー=围巾 belt|ベルト=腰带 cape|マント=披风 uniform|制服=制服,校服
+# Materials and descriptors
+red|赤色=红色 blue|青色=蓝色 green|緑色=绿色 yellow|黄色=黄色 purple|紫色=紫色 pink|ピンク=粉色,粉红色 black|黒色=黑色 white|白色=白色 gray|grey|グレー=灰色 orange|オレンジ色=橙色 gold|golden|金色=金色 silver|銀色=银色 brown|茶色=棕色 cyan=青色 transparent|透明=透明
+broken|damaged|destroyed|壊れ=破损,损坏,破碎 metal|metallic|金属=金属 steel|鋼鉄=钢铁 iron|鉄製=铁制 marble|大理石=大理石 leather|革製=皮革 plastic|プラスチック=塑料 fabric|cloth|布製=布料 victorian=维多利亚 medieval=中世纪 gothic=哥特式 sci_fi|scifi=科幻 cyberpunk=赛博朋克 fantasy|ファンタジー=奇幻 modern=现代 furniture|家具=家具 outdoor=户外 indoor=室内 summer|夏季=夏季 winter|冬季=冬季
+psilocybe=蘑菇,真菌 tendrils|tentacle|tentacles=触手 zombie|ゾンビ=僵尸 gingerbread=姜饼 メロンパン|フランスパン=面包,甜面包 パンツ=裤子 パンプキン=南瓜
+linem|softline|hardline=台词,对白,文字 kiss|キス=亲吻 影なし=无阴影 回転=旋转 effects_line=特效线 アスター=紫菀 アマリリス=朱顶红 すみれ=紫罗兰 チューリップ=郁金香 カーネーション=康乃馨
+katana_blade|tachi=太刀,武士刀 kodachi=小太刀 glock=格洛克,手枪 bowgun=弩 arrows_quiver=箭袋 railings_metal=金属栏杆 guard_rail|handrail=栏杆,扶手 broken_window=破窗 wine_glass=酒杯,杯子 drinking_glass=玻璃杯,杯子 battleaxe=战斧 warhammer=战锤 rapier=刺剑,细剑
+highway=高速公路 concrete=混凝土 castle_wall=城墙 wall_lamp=壁灯 torch=火把 bookshelf_case=书柜 fireworks|花火=烟花,烟火 firework=烟花 arrows_sign=箭头 水面=水波 水しぶき粒子=水花 植え込み=灌木 花壇=花坛
+baseball|野球=棒球 football|soccer|サッカー=足球 basketball|バスケットボール=篮球 tennis|テニス=网球 gate_door=大门
+broadsword=阔剑 chainsword=链锯剑 scabbard|鞘=刀鞘,剑鞘 longbow|ロングボウ=长弓,弓箭 スタンガン=电击枪 grip=握把 parking=停车,停车场
+guitar|ギター=吉他 violin|バイオリン=小提琴 piano|ピアノ=钢琴 drum|ドラム=鼓 trumpet|トランペット=小号 surfboard|サーフボード=冲浪板 skateboard|スケートボード=滑板
+pumpkin|カボチャ=南瓜 ネギ=葱 レシピ本=食谱,书本 体操服=运动服 stocking|stockings|ストッキング=长筒袜,丝袜 ニット帽=针织帽,帽子 ハンチング帽=鸭舌帽,帽子 ヴェール=头纱 あほ毛=呆毛
+snowman|ゆきだるま=雪人 bat_animal|コウモリ=蝙蝠 魔法使い=魔法师 閃光=闪光,光效 スペード=黑桃 ダイア=方片 シルエット=剪影 パネル=面板,展板 ピラミッド=金字塔 台形=梯形 体育館床=体育馆,地板 将棋盤=棋盘 プラモデル=塑料模型
+moan|softmoan|hardmoan|喘ぎ=喘息,拟声词 softkiss=亲吻,拟声词 hardline_text=台词
+lion|ライオン=狮子 wolf|オオカミ=狼 tiger|トラ柄=老虎 fox|キツネ=狐狸 panda|パンダ=熊猫 cow=奶牛 shark|サメ=鲨鱼 dinosaur|恐竜=恐龙 elephant|ゾウ=大象

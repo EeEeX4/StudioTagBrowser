@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StudioTag AI · 道具标注管理</title>
+<style>
+:root{color-scheme:light;--ink:#182c34;--sub:#637781;--line:#dce5e7;--sea:#00766f;--tint:#e1f5ef}*{box-sizing:border-box}
+body{margin:0;background:#f4f7f7;color:var(--ink);font:14px/1.55 'Microsoft YaHei UI',system-ui,sans-serif}
+header,.bar,.split,.flex{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.split,header{justify-content:space-between}
+header{padding:16px max(3vw,24px);background:#122d36;color:white}header b{font-size:19px;letter-spacing:.5px}
+header i{display:inline-block;background:#6ce4cb;color:#133c3e;padding:2px 7px;border-radius:5px;margin-right:8px;font-style:normal}
+header small{color:#acd2d2;margin-left:10px}header button{background:#203e47;color:white;border-color:#40616a}
+main{margin:24px auto;max-width:1560px;width:94%}
+button,input,select{font:inherit;color:inherit;border:1px solid #cddbdd;border-radius:7px;background:white;padding:8px 13px;max-width:100%}
+button{cursor:pointer;white-space:nowrap;font-weight:500}button:hover{border-color:#229d94;color:#08776a;background:#f0fffa}
+button:disabled{opacity:.45;cursor:default}.primary{background:var(--sea);color:white;border-color:var(--sea)}.primary:hover{background:#045851;color:#fff}
+input[type=checkbox]{accent-color:var(--sea);width:16px;height:16px;vertical-align:middle;cursor:pointer}
+input:focus,select:focus{outline:2px solid #19a69d}input[type=search]{min-width:225px}small,.sub{color:var(--sub);font-size:13px}
+h1,h2,h3,p{margin:0}h1{font-size:22px}h2{font-size:19px}h3{font-size:15px}
+.panel,dialog{background:white;border:1px solid var(--line);border-radius:12px;box-shadow:0 2px 5px #11303705}
+#overview{padding:20px 22px;display:grid;grid-template-columns:repeat(5,1fr);margin-bottom:14px}
+.stat{padding-left:20px;border-left:1px solid var(--line);cursor:pointer}.stat:first-child{border:0;padding:0}.stat strong{display:block;font:600 26px/1.45 system-ui;font-variant-numeric:tabular-nums}
+.stat.active strong,.accent{color:var(--sea)}.bar{padding:15px 18px}.notice{background:#e7f3f1;color:#1e5959;padding:11px 16px;border-radius:8px;margin-bottom:20px}
+#notice{max-width:100%;overflow-wrap:anywhere}#action{padding:10px 18px;background:#f8fafa;border-block:1px solid var(--line)}
+#action button,footer button,td button,.notice button{font-size:13px;padding:5px 11px}
+#action label{display:flex;gap:6px;align-items:center}.gap{flex:1}.danger{color:#a64235}
+.table{overflow:auto}table{width:100%;min-width:900px;table-layout:fixed;border-collapse:collapse;text-align:left}
+td,th{padding:12px 9px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}td:first-child{padding-left:18px}
+th{font-size:12px;color:var(--sub);font-weight:500}tr:hover td{background:#f8fcfb}tr.selected td{background:#effbf8}
+.thumb{display:block;width:74px;height:74px;object-fit:contain;background:#e9efef;border-radius:8px;font-size:11px;line-height:74px;text-align:center;color:#788b92}
+img.thumb{cursor:zoom-in}.name{font-weight:600}.cell small{display:block;margin-top:4px;overflow-wrap:anywhere}
+.chip,.badge{display:inline-block;font-size:12px;padding:3px 7px;border-radius:5px;background:#eef2f5;margin:2px 4px 2px 0}
+.pending,.approved{background:#ddf6ee;color:#007266}.uncertain,.error{background:#fff1d5;color:#92570d}
+footer{padding:15px 18px}dialog{padding:22px 25px;width:min(660px,95vw);max-height:90vh;color:var(--ink);box-shadow:0 20px 70px #0d323733}
+dialog::backdrop{background:#10262d75}dialog h2{margin-bottom:12px}
+dialog input:not([type=checkbox]),dialog select{width:100%;margin:5px 0 10px}dialog label{display:block;margin:5px 0}
+dialog p,.explain{margin:10px 0;color:var(--sub)}dialog .bar{padding:16px 0 0;justify-content:flex-end}
+#choices{display:grid;grid-template-columns:1fr 1fr;max-height:32vh;overflow:auto;border-block:1px solid var(--line);padding:9px 0}
+#changes>div{padding:10px 0;border-bottom:1px solid var(--line)}
+#toast{position:fixed;bottom:32px;left:50%;transform:translateX(-50%);background:#183d45;color:white;padding:12px 20px;border-radius:8px;box-shadow:0 4px 18px #10202322}
+#large{width:auto}#large img{width:min(480px,74vw);max-height:70vh;object-fit:contain}
+[hidden]{display:none!important}@media(max-width:760px){header small{display:none}.stat{padding-left:8px}.stat strong{font-size:18px}#overview{padding:12px}.bar{padding:10px}#choices{grid-template-columns:1fr}}
+body{background:#eef3f6;color:#162f39}header{background:#132530;border-bottom:3px solid #55d4bd}main{width:95%;margin:18px auto}header button{border:0}
+.hero{padding:21px 25px;background:#143d43;color:white;border-radius:14px;margin-bottom:14px;gap:20px}
+.hero h1{font-size:23px}.hero p{color:#c6e2e0;margin-top:6px}.hero .primary{background:#74e3c4;color:#102f32}
+.hero button{background:#204e55;color:#d2fbf7;border-color:#477479}.hero button:hover{background:#23595c}
+#overview{grid-template-columns:repeat(6,1fr);padding:9px 12px;gap:7px}.stat{border:0;text-align:left;padding:8px 14px!important;background:white}
+.stat.active{background:#e0f5ef}.stat strong{font-size:23px}.notice{background:#daeae9;margin-bottom:13px}
+#action{position:sticky;top:0;z-index:2;background:#f6fafb}#action button:disabled{opacity:.43}
+table thead{background:#f9fbfc}.name{font-size:15px}td{vertical-align:middle}td:first-child{border-left:3px solid transparent}
+tr.selected td:first-child{border-left-color:#008d80}.thumb{width:74px;height:74px}.dangerous,.conflict{background:#ffe9dc;color:#973c13}
+#pack{max-width:220px}#overview+div #notice{font-weight:500}#action .gap{min-width:8px}
+#flashPanel{padding:14px;background:#f2f7f8;border-radius:8px}#flashPanel p{margin-top:2px}
+#choices input:checked{accent-color:#00766f}#choices label{margin:0;padding:6px}#choices label:has(:checked){background:var(--tint)}
+#editCompare{padding:10px 14px;background:#eaf3f6;border-radius:9px;margin:8px 0}
+#editCompare button{margin-left:8px;padding:4px 7px}#editCompare p{margin:4px 0}
+#large img{width:min(920px,80vw)}.bar h2{font-size:18px}#approve{background:#fff;border:1px solid #98c4bc;color:#16685b}
+@media(max-width:900px){#overview{grid-template-columns:repeat(3,1fr)}.hero{padding:14px}#action{position:static}header{gap:10px}.bar{padding:12px}}
+#lanes{display:flex;flex-wrap:wrap;gap:8px;padding:14px 17px 0;align-items:center}
+#lanes strong{margin-right:6px}#lanes button{font-size:14px;padding:7px 13px}
+#lanes button[aria-pressed="true"]{background:#143d43;color:white;border-color:#143d43}
+#lanes button b{font-weight:650;padding-left:10px;font-variant-numeric:tabular-nums}
+#lanes button:not([aria-pressed="true"])[data-lane="doubts"] b{color:#a5550c}
+#laneInfo{font-size:13px;color:var(--sub);margin:10px 18px 0}
+#classDialog,#classLog{width:min(980px,96vw)}#classPreview{max-height:43vh;overflow:auto}#classPreview th{position:sticky;top:0;background:#eaf3f4}
+#classPreview table{min-width:730px;font-size:13px}#classPreview small{display:block}
+#classHistory>div{padding:13px 0;border-bottom:1px solid var(--line)}
+#classHistory small{display:block}#classHistory{max-height:54vh;overflow:auto}
+.opinion{border-left:3px solid #bdd3dd;padding:3px 7px;margin:6px 0 2px;background:#f1f7fa;color:#315875;font-size:13px;overflow-wrap:anywhere}
+.opinion.agree{border-left-color:#55bc9a;background:#eef9f4;color:#12604d}.opinion.unsure{background:#f4f5f6;color:#526571}.opinion small{color:inherit;line-height:1.5}
+.badge.proposed{background:#e5f0ff;color:#22588e}.badge.handled{background:#d9f6e9;color:#12604d}.badge.doubts{background:#ffecd4;color:#914500}
+#catTools{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+#action details{position:relative}#action summary{cursor:pointer;padding:5px;font-size:13px}
+#extraActions{position:absolute;top:100%;right:0;display:grid;gap:5px;background:white;padding:10px;border:1px solid var(--line);border-radius:10px;box-shadow:0 4px 12px #16323d20;max-height:55vh;overflow:auto;min-width:170px}
+#extraActions button{text-align:left}.cell details{font-size:13px;margin-top:5px}.cell summary{color:#446473;cursor:pointer}
+@media(max-width:850px){#action{position:relative}#lanes{padding:12px 12px 0}#lanes button{padding:6px 8px}#extraActions{right:auto;left:0}}
+#editor #aliases{margin:4px 0 0}#editor #aliases[aria-invalid=true]{border-color:#b54824}
+#editor .wordOptions{gap:4px 12px;font-size:13px}
+#editor .wordOptions label{display:flex;align-items:center;gap:4px;color:var(--sub);cursor:pointer}
+#wordFeedback{overflow-wrap:anywhere}#wordFeedback.invalid{color:#a73518;font-weight:500}
+</style>
+<header><div><b><i>ST</i>StudioTag AI</b><small>工作室道具标注管理　/　1.0.0</small></div><div class="flex"><select id="language" aria-label="Language"><option value="zh-CN">简体中文</option><option value="en">English</option><option value="ja">日本語</option><option value="ko">한국어</option></select><button id="reload">读取工作室快照</button><button id="history">发布记录</button><button id="exit">退出管理器</button></div></header>
+<main>
+<section class="hero split">
+<div><h1 id="intakeTitle">同步道具目录</h1><p id="intakeNote">检测新增与更新，不自动上传或发布。</p></div>
+<div class="flex"><button id="changesOnly">变更记录</button><button id="reviewNew">增量结果</button><button id="accessoryReview" hidden>配饰审核</button><button id="accessory" hidden>配饰</button><button id="increment" class="primary" disabled>分析新增与更新</button></div>
+</section>
+<section class="panel" id="overview"></section>
+<div class="notice split"><div id="notice">正在读取工作室目录…</div><div class="flex"><button id="publish" hidden>重试发布</button><button id="pause" hidden>暂停</button><button id="resume" hidden>继续队列</button><button id="clear" hidden>清空队列</button></div></div>
+<section class="panel">
+<nav id="lanes" aria-label="主类复核"><strong>主类复核</strong>
+<button data-lane="proposed">待采纳<b></b></button><button data-lane="doubts">分类存疑<b></b></button><button data-lane="handled">已处理<b></b></button>
+<button data-lane="differences" title="包括仍然和个人标签不同的已处理项">全部主类差异<b></b></button>
+<span class="gap"></span><button id="classJournal">分类记录与回滚</button></nav>
+<p id="laneInfo"></p>
+<div class="bar"><h2>道具审核</h2><span class="gap"></span>
+<select id="filter" aria-label="筛选"><option value="incoming">常规道具增量</option><option value="accessoryReview">配饰审核 · 未发布</option><option value="accessories">配饰增量</option><option value="inbox">历次变更</option><option value="inboxReview">增量结果</option><option value="proposed">待采纳 · 已有复核建议</option><option value="doubts">分类存疑</option><option value="handled">分类已处理</option><option value="differences">全部主类差异</option><option value="kept">已沿用个人主类</option><option value="missing">缺少别名 · 未分析</option><option value="new">所有未分析</option><option value="pending">待审核</option><option value="uncertain">需确认</option><option value="approved">已发布</option><option value="rejected">已拒绝 / 已撤下</option><option value="error">分析失败</option><option value="queue">队列中</option><option value="all">全部道具</option></select>
+<select id="opinion" aria-label="Luna 复审筛选" hidden><option value="">Luna 复审 · 全部</option><option value="agree">支持原候选</option><option value="change">建议改类</option><option value="unsure">证据不足</option><option value="missing">无有效复审</option></select>
+<select id="pack" aria-label="按变更 MOD 筛选" hidden><option value="">全部变更 MOD</option></select>
+<input type="search" id="q" placeholder="原名、MOD、标签或别名"><button id="find">查询</button><button id="localAccessory" hidden>本地批量打标</button><button id="run" class="primary">新建任务</button></div>
+<div id="action" class="flex"><label><input id="select" type="checkbox">本页全选</label><button id="selectBatch" hidden>选前 500 件</button><small id="sel"></small><button id="unselect" hidden>清空选择</button><span class="gap"></span>
+<div id="catTools"><button id="catAccept" class="primary">采纳建议</button><button id="catAdvice" hidden>采纳 Luna 建议</button><button id="catCorrect">批量纠错</button><button id="catPersonal">选个人主类</button></div><button id="keepLocal" hidden>沿用个人主类</button><button id="undoLocal" hidden>撤销沿用</button><details id="moreTools"><summary>更多工具</summary><div id="extraActions"><button id="series">系列纠错</button><button id="ruleBook">规则记录</button><button id="terms">专名表</button><button id="photos">高清补图</button><button id="combine" title="同一 MOD、同目录的部件结合单件截图，用于复核">系列合拍</button><button id="survey" title="多角度、部件隔离与特效分帧，仅用于离线复核">多视角补图</button><button id="cancelPhotos" hidden>取消补图</button></div></details>
+<button id="remove" class="danger">撤下已发布</button><button id="reject">拒绝建议</button><button id="approve" class="primary">通过并发布</button></div>
+<div class="table"><table><colgroup><col width="48"><col width="96"><col width="23%"><col><col width="17%"><col width="86"></colgroup>
+<thead><tr><th></th><th>预览</th><th>原名 / 已有类别</th><th>搜索词与类别建议</th><th>来源 / 置信度</th><th>操作</th></tr></thead><tbody id="rows"></tbody></table></div>
+<footer class="split"><small id="range"></small><div class="flex"><button id="prev">上一页</button><button id="next">下一页</button></div></footer>
+</section><p class="explain">仅发布已审核的条目。回到工作室选择「工具 → 刷新目录」生效。个人标签独立保留，手动别名优先。</p>
+</main>
+<dialog id="classDialog" aria-labelledby="classTitle">
+<h2 id="classTitle">批量调整主类</h2>
+<label id="catField">指定统一主类<select id="catChoice"></select></label>
+<p id="classNote"></p><div id="classPreview"></div>
+<p>只改审核候选。个人标签、名称、风格和发布文件保持原样。其他疑点会继续留在「需确认」。</p>
+<div class="bar"><button data-close>取消</button><button id="catSave" class="primary" disabled>确认并保存候选</button></div></dialog>
+<dialog id="classLog"><h2>分类记录与回滚</h2>
+<p>按批次恢复之前的审核状态和候选。若有后续操作，请先撤销较新的相关批次。回滚不改个人标签或发布文件。</p>
+<div id="classHistory"></div><div class="bar"><button data-close>关闭</button></div></dialog>
+<dialog id="task"><h2 id="taskTitle">新建标注任务</h2><p id="scope"></p>
+<div class="flex"><label>处理上限<input id="limit" type="number" value="20" min="1" max="5000"></label><label>置信度阈值<input id="threshold" type="number" min=".5" max="1" step=".01"></label></div>
+<label>推理方式<select id="mode"><option value="flash">DeepSeek V4.1 Flash · OpenCode Go · 16 并发</option><option value="builtin">本机 GGUF · CPU 离线运行</option><option value="api">本地 / 云端 API · OpenAI 兼容</option></select></label>
+<div id="flashPanel" hidden>
+<p>最多同时处理 16 件，优先使用文本，存疑时读取已有图。任务独立于工作室运行，只写入候选库。</p>
+<label>本次密钥（留空将读取本机 OpenCode 配置或 Reasonix）<input type="password" autocomplete="off" id="flashKey" placeholder="仅发往 opencode.ai，不保存密钥"></label>
+<label><input id="flashText" type="checkbox"> 允许本批发送道具名、资源短名、目录、MOD 名与同组参考名，可能消耗额度</label>
+<label id="flashPicture"><input id="flashImages" type="checkbox"> 允许本批存疑项发送道具预览图及同组合拍图</label>
+</div>
+<div id="builtin"><label>本地文本模型<input id="model"></label><label id="proj">视觉投影文件<input id="projector"></label><small id="server"></small></div>
+<label><input type="checkbox" id="vision"> 文本存疑、分类冲突或低于阈值时，用现有预览图复核</label>
+<label id="thinkOptions"><input type="checkbox" id="thinkRetry"> 看图后仍存疑时，开启思考复判一次（仅本地 Qwen API）</label>
+<small id="localNote">本地 Qwen API 的常规文本和首次看图关闭思考。本地接口还会参考资源文件名与同 MOD 同目录最多四个关联条目。原标签只在本地比对。高清缓存仅在需要看图时读取。</small>
+<div id="api" hidden><div id="providers"></div><p>密钥只用于本次任务，服务地址和模型名会在本地保存。远程服务仅支持 HTTPS。</p></div>
+<p>本机推理和自定义 API 等待工作室退出，按单件处理。重新分析会替换未通过的机器建议，已发布内容在再次审核前保持不变。关闭标签页不会暂停任务。</p>
+<div class="bar"><button data-close>取消</button><button id="start" class="primary">加入队列并开始</button></div></dialog>
+<dialog id="editor"><h2 id="editing"></h2><p id="basis"></p><div id="editCompare"></div>
+<label for="aliases"><span id="wordLabel">中文别名</span> · 多个词用逗号或顿号分隔</label>
+<input id="aliases" maxlength="512" aria-describedby="wordFeedback">
+<div class="split wordOptions"><small id="wordFeedback" role="status"></small><label><input id="splitSpaces" type="checkbox">也按空格分词</label></div>
+<p>主类单选，风格和主题可多选 · 不修改个人标签</p><input type="search" id="tagQuery" placeholder="查找分类"><div id="choices"></div><div class="bar"><button data-close>取消</button><button id="save" class="primary">保存为待审核</button></div></dialog>
+<dialog id="journal"><h2>发布与回滚</h2><p>回滚恢复该批次之前的已发布内容。若同一道具有更新的批次，请先回滚较新的批次。</p><div id="changes"></div><div class="bar"><button data-close>关闭</button></div></dialog>
+<dialog id="large"><img alt="道具预览"><div class="bar"><button data-close>关闭</button></div></dialog>
+<dialog id="family" style="width:min(880px,95vw)">
+<div class="split"><h2>系列纠错</h2><button data-close>关闭</button></div>
+<b id="familyName"></b><small id="familyScope"></small>
+<details><summary id="dictionary"></summary><div id="dictRows" style="max-height:180px;overflow:auto"></div></details>
+<div id="ruleFields">
+<div class="flex"><label>同 MOD 同目录内匹配<select id="matchMode"><option value="family">同系列 · 忽略末尾款号</option><option value="exact">原名相同</option><option value="prefix">指定前缀 · 按词分隔</option></select></label>
+<label id="prefixBox" hidden>原名前缀<input id="seriesPrefix"></label><label>纠正主类<select id="seriesTag"></select></label></div>
+<div class="flex"><label>替换旧词片段<input id="oldTerm" maxlength="24" placeholder="留空则重设中文词"></label>
+<label>新中文词<input id="newTerm" maxlength="24" placeholder="留空只改分类"></label></div>
+</div>
+<small>重设会替换全部候选词，代号仅更改描述标签。前缀模式须指定旧词或只改分类。已人工处理、已发布、未分析和排队中的条目将跳过。规则也用于后续分析。</small>
+<p id="ruleSummary" aria-live="polite"></p><div id="diffRows" style="overflow:auto;max-height:32vh"></div>
+<div class="bar"><button id="tryRule">预览变化</button><button id="applyRule" disabled class="primary">保存规则并更新候选</button></div>
+</dialog>
+<dialog id="ruleLog"><h2>系列规则记录</h2><p>停用只影响后续分析。撤销同时恢复该批次的候选，遇到后续修改时整批保留。</p>
+<div id="ruleRows"></div><div class="bar"><button data-close>关闭</button></div></dialog>
+<div id="toast" hidden></div><script src="/locale.js"></script><script src="/app.js"></script></html>

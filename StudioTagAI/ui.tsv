@@ -1,0 +1,460 @@
+发现不兼容标签，已保留可用字段，请同步分类库	Some tags are incompatible. Sync categories.	非対応のタグがあります。分類を同期してください。	호환되지 않는 태그가 있습니다. 분류를 동기화하세요.
+已取消	Canceled	キャンセル済み	취소됨
+已完成	Done	完了	완료
+ AI 补图 	 AI previews 	 AIプレビュー 	 AI 미리보기 
+，跳过 	, skipped 	、スキップ 	, 건너뜀 
+AI 补图 	AI previews 	AIプレビュー 	AI 미리보기 
+缺少 Sideloader 道具映射，已保护上次标注目录。请更新 KK BepisPlugins。	Missing Sideloader mapping. Previous catalog preserved. Update KK BepisPlugins.	対応情報がありません。前回の目録を保持しました。KK BepisPluginsを更新してください。	매핑이 없어 이전 목록을 유지합니다. KK BepisPlugins를 업데이트하세요.
+正在同步标注中心…	Syncing tag manager…	タグ管理を同期中…	태그 관리자 동기화 중…
+导出失败 	Export failed 	出力失敗 	내보내기 실패 
+已同步目录，标注中心在浏览器中打开	Catalog synced. Opening tag manager in browser.	同期完了。ブラウザでタグ管理を開きます。	동기화 완료. 브라우저에서 태그 관리자를 엽니다.
+请运行 BepInEx/StudioTagAI/启动标注.cmd	Run BepInEx/StudioTagAI/启动标注.cmd	BepInEx/StudioTagAI/启动标注.cmd を実行してください	BepInEx/StudioTagAI/启动标注.cmd 실행
+增量检测失败 	Change check failed 	変更確認失敗 	변경 확인 실패 
+道具目录尚未就绪，请稍后刷新	Catalog not ready. Refresh shortly.	準備中です。しばらくして更新してください。	목록 준비 중입니다. 잠시 후 새로 고치세요.
+正在保存目录，请稍后刷新	Saving catalog. Refresh shortly.	目録を保存中です。後で更新してください。	목록 저장 중입니다. 잠시 후 새로 고치세요.
+读取道具失败，请刷新目录	Could not load items. Refresh the catalog.	読込失敗。目録を更新してください。	로드 실패. 목록을 새로 고치세요.
+尚无道具，请等工作室加载完再刷新	Wait for Studio to load, then refresh.	スタジオ読込後に更新してください。	스튜디오 로드 후 새로 고치세요.
+Sideloader 未提供道具映射，暂用原生目录。请更新 KK BepisPlugins 后重启工作室。	No Sideloader mapping. Using native categories. Update KK BepisPlugins and restart Studio.	標準分類を使用中。KK BepisPluginsを更新し再起動してください。	기본 분류 사용 중. KK BepisPlugins 업데이트 후 다시 시작하세요.
+未标注作者	Unknown author	作者不明	작가 미상
+当前类别  	Category  	分類  	분류  
+上级类别  	Parent  	親分類  	상위 분류  
+创建顶层类别	New root category	最上位分類を追加	최상위 분류 추가
+名称不能包含斜杠或逗号	No slashes or commas	スラッシュとカンマは使えません	슬래시와 쉼표는 사용할 수 없습니다
+取消	Cancel	取消	취소
+保存	Save	保存	저장
+删除「	Delete “	削除「	삭제 「
+这会删除该类别及其 {0} 个子类，并从 {1} 件道具移除该分支的标签。	Delete this category and {0} subcategories? Their tags will be removed from {1} items.	この分類と子分類{0}件を削除し、{1}件のタグを外します。	이 분류와 하위 분류 {0}개를 삭제하고 아이템 {1}개에서 태그를 제거합니다.
+确认删除	Delete	削除する	삭제 확인
+将当前浏览的 	Add 	対象 	대상 
+ 件道具加入自建类	 items to custom categories	 件を自作分類に追加	개를 사용자 분류에 추가
+勾选要从 	Remove categories from 	対象 	대상 
+ 件已选道具移除的类别（含子类）	 items, including subcategories	 件から子分類も含めて外す	개에서 하위 분류까지 제거
+追加到 	Tag 	追加 	추가 
+ 件 · 已有主类跳过，风格可叠加	 items. Keep existing primary categories.	 件。既存の主分類は保持	개. 기존 주 분류 유지
+个人主类单选，主题、风格与自建分类可多选	One primary category. Multiple styles, themes and custom tags allowed.	主分類は1つ。テーマ・作風・自作は複数可。	주 분류는 하나, 테마·스타일·사용자 분류는 복수 선택 가능
+检索类别	Find category	分類検索	분류 찾기
+已选 	Selected 	選択 	선택 
+ 个类别	 categories	 分類	개 분류
+移除类别	Remove	分類を外す	분류 제거
+追加类别	Add tags	分類を追加	분류 추가
+保存类别	Save tags	分類を保存	분류 저장
+没有匹配的类别	No categories found	該当分類なし	일치하는 분류 없음
+−  默认分类	−  Built-in	−  標準分類	−  기본 분류
++  默认分类	+  Built-in	+  標準分類	+  기본 분류
+类别颜色	Category color	分類の色	분류 색상
+恢复默认	Reset	初期化	초기화
+保存颜色	Save color	色を保存	색상 저장
+水平角度	Yaw	左右角	좌우 각도
+俯仰角度	Pitch	上下角	상하 각도
+默认角度	Default	標準角度	기본 각도
+相对默认视角，水平 ±360°，俯仰 ±90°	Relative to default. Yaw ±360°, pitch ±90°	標準から左右 ±360°、上下 ±90°	기본 각도 기준 좌우 ±360°, 상하 ±90°
+按此角度重生成	Render at this angle	この角度で再生成	이 각도로 다시 생성
+道具详情	Details	詳細	상세
+重新停靠	Dock	再固定	고정
+已停靠	Docked	固定中	고정됨
+查看大图	Enlarge	拡大表示	크게 보기
+查看 3D	View 3D	3D表示	3D 보기
+来源   	Source   	出典   	출처   
+\n作者   	\nAuthor   	\n作者   	\n작가   
+\n原目录   	\nOriginal   	\n元の分類   	\n원본 분류   
+游戏内置	Base game	ゲーム標準	기본 게임
+\n道具 ID   	\nItem ID   	\nアイテムID   	\n아이템 ID   
+\n已审核类别   	\nReviewed   	\n審査済み   	\n검토 완료   
+原名   	Original   	原名   	원래 이름   
+资源更新  ·  标记已读	Updated · Mark read	更新 · 既読にする	업데이트 · 읽음 처리
+新增  ·  标记已读	New · Mark read	新規 · 既読にする	신규 · 읽음 처리
+同 MOD  	Same mod  	同じMOD  	같은 MOD  
+同 MOD	Same mod	同じMOD	같은 MOD
+同作者  	By author  	同じ作者  	같은 작가  
+同作者	By author	同じ作者	같은 작가
++ 添加分类与搜索词	+ Add tags and search terms	+ 分類・検索語を追加	+ 분류 및 검색어 추가
+分类冲突 · 已保留个人主类	Conflict · Personal category kept	競合 · 個人の主分類を保持	충돌 · 개인 분류 유지
+代号保留原名，中文词用于检索	Codes kept · Chinese terms for search	型番を保持 · 中国語で検索可	코드 유지 · 중국어 검색 가능
+个人别名优先	Personal aliases first	個人の別名を優先	개인 별칭 우선
+AI 已审核 · 个人设置优先	Reviewed · Personal tags first	審査済み · 個人優先	검토 완료 · 개인 태그 우선
+个人标签单独保存在本机	Personal tags are stored locally	個人タグは端末に保存	개인 태그는 기기에 저장
+编辑分类	Edit tags	分類を編集	분류 편집
+编辑搜索词	Search terms	検索語を編集	검색어 편집
+编辑中文别名	Chinese aliases	中国語別名を編集	중국어 별칭 편집
+保存分类后查看下一件	Next item after saving	保存後に次へ	저장 후 다음 항목
+最近用过的分类将出现在这里	Recent categories appear here	最近使った分類を表示	최근 사용한 분류가 여기에 표시됩니다
+快速添加   ·   数字键 1–8	Quick add · Keys 1–8	クイック追加 · 1–8	빠른 추가 · 숫자 1–8
+按模型重生成缩略图	Rebuild thumbnail	サムネイル再生成	썸네일 다시 생성
+调整角度	Set angle	角度調整	각도 조정
+恢复原图	Restore	元に戻す	원본 복원
+缩略图调整不会影响场景模型。\n高清和 3D 仅在查看时生成。	Scene models are unaffected.\nHD and 3D load on demand.	シーンには影響しません。\n高画質と3Dは表示時に生成します。	장면에 영향을 주지 않습니다.\n고화질 및 3D는 볼 때만 생성합니다.
+＋  放入场景	＋ Add to scene	＋ シーンに追加	＋ 장면에 추가
+★ 已收藏	★ Saved	★ 登録済み	★ 즐겨찾기
+☆ 收藏	☆ Favorite	☆ お気に入り	☆ 즐겨찾기
+放入场景	Add to scene	シーンに追加	장면에 추가
+★ 取消收藏	★ Unfavorite	★ お気に入り解除	★ 즐겨찾기 해제
+☆ 加入收藏	☆ Favorite	☆ お気に入り追加	☆ 즐겨찾기 추가
+标记已读	Mark read	既読にする	읽음 처리
+查看同 MOD 道具	Same mod	同じMODのアイテム	같은 MOD 보기
+编辑类别...	Edit tags…	分類を編集…	분류 편집…
+\n原名：	\nOriginal: 	\n原名：	\n원래 이름: 
+\n标签: 	\nTags: 	\nタグ：	\n태그: 
+正在整理道具目录…	Indexing items…	目録を作成中…	목록 정리 중…
+缺预览图	No preview	画像なし	미리보기 없음
+检查缩略图  	Checking previews  	画像を確認中  	미리보기 확인 중  
+读取道具失败，请查看下方错误详情	Load failed. See details below.	読込失敗。下のエラーを確認してください。	로드 실패. 아래 오류를 확인하세요.
+工作室道具目录尚未就绪	Studio catalog not ready	スタジオの目録を準備中	스튜디오 목록 준비 중
+没有匹配的道具	No matching items	該当アイテムなし	일치하는 아이템 없음
+刷新目录	Refresh	目録更新	새로 고침
+在全库中搜索	Search all	全体を検索	전체 검색
+查看全部道具	Show all	すべて表示	전체 보기
+冲突	Diff	競合	충돌
+更新	Upd	更新	갱신
+新增	New	新規	신규
+无预览	None	なし	없음
+悬停补图	Hover	ホバー	마우스 오버
+排队中	Queued	待機中	대기 중
+载入中	Loading	読込中	로딩 중
+浏览时自动补图	Auto-fill previews	自動補完	자동 미리보기
+内存缓存上限	Cache limit	キャッシュ上限	캐시 한도
+已用 {0} 张，纹理约 {1:0.0} MiB	{0} cached, textures ~{1:0.0} MiB	{0} 枚使用中、約 {1:0.0} MiB	{0}장 사용 중, 약 {1:0.0} MiB
+ 张，按 256 × 256 估算约 	 images at 256 × 256 ≈ 	 枚、256 × 256 で約 	장, 256 × 256 기준 약 
+，当前页至少保留 	, page minimum 	、ページ最低 	, 페이지 최소 
+ 张	 images	 枚	장
+已开启	On	オン	켜짐
+已关闭	Off	オフ	꺼짐
+停留时间	Delay	待ち時間	대기 시간
+自动补图包大小上限	Auto-fill size limit	補完サイズ上限	자동 생성 크기 제한
+不限	Unlimited	無制限	무제한
+相关度优先	Relevance first	関連度優先	관련도 우선
+收藏优先	Favorites first	お気に入り優先	즐겨찾기 우선
+开发者搜索	Dev search	開発者検索	개발자 검색
+新增与更新	New & updated	新規・更新	신규 및 업데이트
+手动标记已读，不影响标注审核	Mark manually. Reviews are unaffected.	手動で既読にします。審査には影響しません。	수동으로 읽음 처리합니다. 검토에는 영향이 없습니다.
+打开道具详情后自动标记已读	Mark as read when details open	詳細を開いた時に既読にする	상세 정보 열면 읽음 처리
+下次启动清除上次未读，保留新检测到的变化	Clear previous alerts on restart. Keep new changes.	次回起動時に過去の通知のみ消去	재시작 시 이전 알림만 지우기
+应用	Apply	適用	적용
+标签未写入，请检查文件并刷新目录	Tags not saved. Check the file and refresh.	タグ未保存。ファイルを確認して再読込してください	태그 미저장. 파일 확인 후 새로 고침
+标签保存失败	Could not save tags	タグの保存に失敗	태그 저장 실패
+管理	Manage	管理	관리
+重命名	Rename	名前変更	이름 변경
+新建子类	Add subcategory	子分類を追加	하위 분류 추가
+设置颜色	Set color	色の設定	색상 설정
+删除	Delete	削除	삭제
+全部	All	すべて	전체
+收藏	Favorites	お気に入り	즐겨찾기
+最近	Recent	履歴	최근
+未分类	Unsorted	未分類	미분류
+新增 	New 	新規 	신규 
+   /   更新 	   /   Updated 	   /   更新 	   /   변경 
+常用搜索与管理    ›	Search & manage    ›	検索と管理    ›	검색 및 관리    ›
+分类	Types	分類	분류
+作者	Author	作者	제작자
+自建	Mine	自作	사용자
+查找作者 / MOD	Find author / MOD	作者・MODを検索	제작자 / MOD 검색
+查找分类	Find category	分類を検索	분류 검색
+暂无自建分类	No custom categories	自作分類なし	사용자 분류 없음
+没有匹配项	No matches	該当なし	일치 항목 없음
++ 新分类	+ Category	+ 新規分類	+ 새 분류
+标注中心	Tag center	タグ管理	태그 센터
+道具标签	Item tags	アイテムタグ	아이템 태그
+搜索与道具管理	Search & manage items	検索と管理	검색 및 아이템 관리
+预览、搜索与已读设置	Preview, search & alerts	プレビュー・検索・通知	미리보기, 검색 및 알림
+新建类别	New category	新規分類	새 분류
+重命名类别	Rename category	分類名の変更	분류 이름 변경
+删除类别	Delete category	分類の削除	분류 삭제
+编辑类别	Edit categories	分類の編集	분류 편집
+个人搜索词	My search terms	個人検索語	내 검색어
+纠正中文别名	Edit Chinese aliases	中国語別名の修正	중국어 별칭 수정
+缩略图角度	Thumbnail angle	サムネイル角度	썸네일 각도
+道具浏览器	Items	アイテム	아이템
+‹ 返回	‹ Back	‹ 戻る	‹ 뒤로
+范围	Here	範囲	범위
+当前范围	Here	範囲内	현재 범위
+全库	Global	全体	전체
+保留关键词，切到全库搜索	Search everywhere with these terms	検索語を保って全体を検索	같은 검색어로 전체 검색
+查看搜索历史、收藏与管理	Search history, favorites & tools	検索履歴・お気に入り・管理	검색 기록, 즐겨찾기 및 관리
+退出多选	Done	終了	완료
+多选	Select	選択	선택
+工具	Tools	ツール	도구
+刷新	Refresh	再読込	새로 고침
+暂停生成	Pause	一時停止	일시 정지
+继续生成	Resume	再開	재개
+生成全图	Generate	一括生成	전체 생성
+生成全部缩略图	Build previews	サムネ一括生成	썸네일 일괄 생성
+加入自建	Add	追加	추가
+当前类加入自建类	Add to custom	自作分類に追加	사용자 분류에 추가
+同步中	Syncing	同期中	동기화 중
+设置	Settings	設定	설정
+浏览设置	Preferences	表示設定	보기 설정
+悬浮	Float	フロート	플로팅
+底部悬浮按钮	Floating button	下部ボタン	하단 플로팅 버튼
+取消补图	Stop	中止	중지
+重置	Reset	リセット	초기화
+重置布局	Reset layout	配置リセット	배치 초기화
+搜索	Search	検索	검색
+在当前范围搜索	Search here	範囲内を検索	현재 범위 검색
+搜索道具、标签、作者或 MOD	Find items, tags, authors or MODs	アイテム・タグ・作者・MODを検索	아이템, 태그, 제작자, MOD 검색
+搜索道具	Find items	アイテムを検索	아이템 검색
+最近放入	Recently added to scene	配置履歴	최근 배치
+我的收藏	My favorites	お気に入り	내 즐겨찾기
+全部道具	All items	全アイテム	모든 아이템
+切换图文、图片和列表	Switch cards, images or list	カード・画像・一覧を切替	카드, 이미지, 목록 전환
+缩略图尺寸	Thumbnail size	サムネイルサイズ	썸네일 크기
+标签只读，请检查文件后刷新目录	Read-only tags. Check file and refresh.	タグ読取専用。ファイル確認後、再読込	읽기 전용. 파일 확인 후 새로 고침
+正在保存标签…	Saving tags…	タグ保存中…	태그 저장 중…
+正在筛选…	Filtering…	絞り込み中…	필터링 중…
+框选或 Shift 连选，切换筛选时仅保留匹配项	Drag or Shift-select. Filtering keeps matches only.	ドラッグ・Shiftで複数選択。絞り込み時は一致分のみ保持	드래그 또는 Shift로 선택. 필터에 맞는 항목만 유지
+双击放入  ·  拖到分类打标  ·  Ctrl + 单击组合筛选	Double-click to place  ·  Drag to tag  ·  Ctrl+click to combine	ダブルクリックで配置  ·  ドラッグで分類  ·  Ctrl+クリックで複合検索	더블 클릭으로 배치  ·  드래그로 분류  ·  Ctrl+클릭으로 복합 검색
+双击放入场景，右键更多操作	Double-click to place, right-click for options	ダブルクリックで配置、右クリックで操作	더블 클릭으로 배치, 우클릭으로 메뉴
+首页	First	最初	처음
+末页	Last	最後	끝
+生成中	Building	生成中	생성 중
+已暂停	Paused	停止中	일시 정지
+{0}  {1}/{2}    已有 {3}    新增 {4}    无图 {5}    失败 {6}	{0}  {1}/{2}    Existing {3}    New {4}    Missing {5}    Failed {6}	{0}  {1}/{2}    既存 {3}    新規 {4}    なし {5}    失敗 {6}	{0}  {1}/{2}    기존 {3}    신규 {4}    없음 {5}    실패 {6}
+暂停	Pause	停止	정지
+继续	Resume	再開	재개
+收起	Hide	折り畳む	접기
+选本页	Page	この頁	이 페이지
+全选筛选结果	Select filtered	結果を全選択	결과 전체 선택
+清空	Clear	解除	해제
+撤销	Undo	元に戻す	취소
+已撤销上次批量打标	Last batch undone	一括タグ付けを取り消しました	일괄 태그 취소됨
+重生成缩略图	Rebuild previews	サムネ再生成	썸네일 재생성
+手动	Manual	手動	수동
+查看详情后	On view	詳細表示時	상세 보기
+重启后	Restart	再起動時	재시작 시
+最近新增	New items	新着	신규 아이템
+新增配饰	New accessories	新着アクセサリー	신규 액세서리
+资源更新	Updated assets	更新素材	업데이트된 리소스
+已标记 	Read: 	既読 	읽음 
+ 件为已读，剩余 	, remaining: 	 件、残り 	개, 남음 
+ 件	 items	 件	개
+保存已读状态失败	Could not save read status	既読状態の保存に失敗	읽음 상태 저장 실패
+ 件  ·  配饰 	 items  ·  Accessories 	 件  ·  アクセサリー 	개  ·  액세서리 
+  ·  更新 	  ·  Updated 	  ·  更新 	  ·  변경 
+  ·  移出 	  ·  Removed 	  ·  削除 	  ·  제거 
+  /  标注中心	  /  Tag center	  /  タグ管理	  /  태그 센터
+目录格式错误	Invalid catalog format	目録の形式エラー	목록 형식 오류
+高清不可用	HD unavailable	HD利用不可	HD 사용 불가
+无可渲染模型	No renderable model	描画できるモデルなし	표시 가능한 모델 없음
+模型包超过 512 MiB	Model exceeds 512 MiB	モデルが512 MiB超過	모델 512 MiB 초과
+正在读取模型 	Reading model 	モデル読込中 	모델 읽는 중 
+正在载入 3D 模型…	Loading 3D model…	3Dモデル読込中…	3D 모델 로딩 중…
+正在生成高清预览…	Generating HD preview…	HD画像生成中…	HD 미리보기 생성 중…
+3D 模型	3D model	3Dモデル	3D 모델
+切回高清	HD	HDに戻る	HD 전환
+看原图	Original	元画像	원본
+适应	Fit	全体	맞춤
+，按 Esc 返回详情	, Esc for details	、Escで詳細へ	, Esc로 상세 보기
+左键旋转    ·    滚轮缩放    ·    放大后右键平移    ·    Esc 返回详情	Left drag to rotate  ·  Scroll to zoom  ·  Right drag to pan  ·  Esc to return	左ドラッグで回転  ·  ホイールで拡大  ·  右ドラッグで移動  ·  Escで戻る	왼쪽 드래그 회전  ·  휠 확대  ·  오른쪽 드래그 이동  ·  Esc 복귀
+，显示原图	, showing original	、元画像を表示	, 원본 표시
+原图	Original	元画像	원본
+高清	HD	HD	HD
+    ·    滚轮缩放    ·    拖动查看    ·    Esc 返回详情	    ·    Scroll to zoom    ·    Drag to pan    ·    Esc to return	    ·    ホイールで拡大    ·    ドラッグで移動    ·    Escで戻る	    ·    휠 확대    ·    드래그 이동    ·    Esc 복귀
+场景	Scenes	シーン	장면
+家具	Furniture	家具	가구
+生活杂物	Everyday items	生活雑貨	생활용품
+武器与载具	Weapons & vehicles	武器・乗り物	무기 및 탈것
+特效与辅助	Effects & guides	演出・補助	효과 및 보조
+角色配饰	Character props	キャラ小物	캐릭터 소품
+配饰	Accessories	アクセサリー	액세서리
+H道具	Adult props	成人向け	성인용 소품
+风格	Style	スタイル	스타일
+主题	Theme	テーマ	테마
+道具标签 - 类别颜色	Item tags - Color	アイテムタグ - 色	아이템 태그 - 색상
+已撤销最近一次打标	Last tag change undone	直前のタグ変更を取り消しました	마지막 태그 변경 취소됨
+等待恢复	Waiting to restore	復元待ち	복원 대기
+等待渲染	Render queued	描画待ち	렌더링 대기
+正在后台读取模型…	Reading model in background…	バックグラウンド読込中…	백그라운드 로딩 중…
+已恢复原预览	Original restored	元画像を復元しました	원본 복원됨
+恢复原预览失败	Restore failed	復元に失敗	복원 실패
+已保存模型缩略图	Thumbnail saved	サムネ保存済み	썸네일 저장됨
+没有可渲染的静态模型	No static model to render	描画可能な静的モデルなし	표시할 정적 모델 없음
+重生成失败	Rebuild failed	再生成に失敗	재생성 실패
+{0} {1}/{2}  ·  成功 {3}  ·  未完成 {4}	{0} {1}/{2}  ·  Done {3}  ·  Pending {4}	{0} {1}/{2}  ·  完了 {3}  ·  未完了 {4}	{0} {1}/{2}  ·  완료 {3}  ·  미완료 {4}
+标签文件读取失败，已暂停写入	Tag file unreadable. Writes paused.	タグ読込失敗。書込停止中	태그 읽기 실패. 쓰기 중지
+已取消收藏	Removed from favorites	お気に入り解除	즐겨찾기 해제
+已加入收藏	Added to favorites	お気に入り登録	즐겨찾기 추가
+已取消收藏：	Unfavorited: 	お気に入り解除：	즐겨찾기 해제: 
+已加入收藏：	Favorited: 	お気に入り登録：	즐겨찾기 추가: 
+已添加：	Added: 	追加：	추가: 
+已放入场景	Placed in scene	配置済み	장면에 배치됨
+添加失败	Add failed	追加失敗	추가 실패
+放入场景失败	Placement failed	配置失敗	배치 실패
+游戏内目录	Game catalog	ゲーム目録	게임 목록
+来源未解析	Unknown source	出所不明	출처 불명
+未命名 MOD	Unnamed MOD	名称未設定MOD	이름 없는 MOD
+按名称	Name	名前順	이름순
+索引 	Index 	索引 	색인 
+有图优先	Images first	画像優先	이미지 우선
+相关度	Relevance	関連度	관련도
+按 MOD	By MOD	MOD順	MOD별
+请输入一个不含斜杠或逗号的名称	Enter a name without slashes or commas	スラッシュやカンマを含まない名前を入力	슬래시와 쉼표 없이 이름을 입력하세요
+默认分类	Default categories	標準分類	기본 분류
+该名称已存在	Name already exists	使用中の名前です	이미 사용 중인 이름
+已创建：	Created: 	作成：	생성: 
+已重命名：	Renamed: 	名前変更：	이름 변경: 
+工作室取色器暂不可用	Studio color picker unavailable	カラーピッカー利用不可	색상 선택기 사용 불가
+请先关闭当前打开的工作室取色器	Close the Studio color picker first	先にカラーピッカーを閉じてください	색상 선택기를 먼저 닫으세요
+已更新类别颜色：	Category color updated: 	分類色更新：	분류 색상 변경: 
+已从 	Removed categories from 	分類削除：	분류 제거: 
+已更新 	Updated 	分類更新：	분류 변경: 
+ 件道具移除所选类别	 items	 件	개
+ 件道具的类别	 items	 件	개
+已保存个人分类	My categories saved	個人分類を保存しました	내 분류 저장됨
+已删除类别：	Deleted category: 	分類削除：	분류 삭제: 
+，更新 	, updated 	、更新 	, 변경 
+ 件道具	 items	 件	개
+标签文件已在外部更改，请先用工具刷新目录	Tags changed externally. Refresh from Tools.	外部で変更されました。ツールから再読込してください	외부 변경 감지. 도구에서 새로 고침
+标签文件缺少 tags 根节点	Missing tags root	tagsルートなし	tags 루트 누락
+道具记录缺少 key 或含有未知标签	Missing key or unknown tag	キーなし、または不明なタグ	키 누락 또는 알 수 없는 태그
+未知节点 	Unknown node 	不明なノード 	알 수 없는 노드 
+标签文件包含空类别	Empty category in tag file	空の分類があります	빈 분류가 있음
+标签文件尚未成功读取	Tag file not loaded	タグ未読込	태그 파일 미로드
+图文	Cards	カード	카드
+图片	Images	画像	이미지
+列表	List	一覧	목록
+概览	Overview	概要	개요
+标注	Tags	タグ	태그
+预览设置	Preview	表示設定	미리보기
+来源	Source	出所	출처
+缺中文词	No Chinese terms	中国語なし	중국어 없음
+分类冲突	Tag conflicts	分類競合	분류 충돌
+道具管理   /   保留当前关键词	Manage items   /   Keep search terms	管理   /   検索語を保持	관리   /   검색어 유지
+全部已读 (	Read all (	すべて既読 (	모두 읽음 (
+已读：	Read: 	既読：	읽음: 
+点击切换手动、查看详情后、重启后。只清除新增和更新提醒，不影响审核。	Switch manual, on view or restart. Only alerts are cleared.	手動・詳細表示時・再起動時を切替。通知のみ消去。	수동, 상세 보기, 재시작 전환. 알림만 지웁니다.
+打开标注中心   ·   新增 / 待审核 / 需确认	Tag center   ·   New / Pending / Review	タグ管理   ·   新規 / 未審査 / 要確認	태그 센터   ·   신규 / 대기 / 확인
+收藏的搜索	Saved searches	保存した検索	저장한 검색
+最近搜索	Recent searches	検索履歴	최근 검색
+搜索后点下方收藏	Search, then save below	検索後、下のボタンで保存	검색 후 아래에서 저장
+回车或查看道具后记录	Enter or view an item to record	Enterまたは詳細表示で記録	Enter 또는 상세 보기로 기록
+收藏当前搜索	Save search	検索を保存	검색 저장
+清空历史	Clear history	履歴消去	기록 삭제
+关闭	Close	閉じる	닫기
+添加 	Added 	追加 	추가 
+，跳过重复或已有主类 	, skipped duplicates or existing types: 	、重複・分類済みを除外 	, 중복 또는 기존 분류 제외 
+  ·  Ctrl+Z 撤销	  ·  Ctrl+Z to undo	  ·  Ctrl+Z 取消	  ·  Ctrl+Z 취소
+拖到左侧分类	Drag to category	分類にドラッグ	분류로 드래그
+添加到 	Add to 	追加先 	추가 위치 
+大图	HD	拡大	확대
+图	Img	画像	그림
+补图	Build	生成	생성
+别名文件中含有类别	Category found in aliases	別名に分類が含まれています	별칭에 분류 포함
+别名读取失败，已暂停写入	Cannot read aliases. Writes paused.	別名読込失敗。書込停止中	별칭 읽기 실패. 쓰기 중지
+无	None	なし	없음
+（与类别冲突，已忽略）	 (category conflict, ignored)	（分類競合のため無視）	 (분류 충돌로 무시됨)
+别名文件无法读取，请修复后刷新目录。	Fix the alias file and refresh.	別名ファイル修正後、再読込してください。	별칭 파일을 수정하고 새로 고침하세요.
+请用空格或逗号分隔，不能包含斜杠。	Separate with spaces or commas. No slashes.	空白かカンマ区切り。スラッシュ不可。	공백 또는 쉼표로 구분하세요. 슬래시 금지.
+未保存，请检查文件权限或刷新目录后重试。	Check permissions or refresh and retry.	権限を確認するか再読込して再試行してください。	권한 확인 또는 새로 고침 후 다시 시도하세요.
+别名保存失败	Alias save failed	別名保存失敗	별칭 저장 실패
+已恢复自动别名	Automatic aliases restored	自動別名に戻しました	자동 별칭 복원됨
+别名已保存	Aliases saved	別名保存済み	별칭 저장됨
+型号保留原名。识别结果显示在详情标签中。	Model codes stay intact. See details for tags.	型番は原名を維持。タグは詳細で確認。	모델명 유지. 태그는 상세 정보에서 확인하세요.
+修改 AI 描述标签请到「工具 → AI 标注」。	Edit AI tags in Tools → Tag center.	AIタグはツール → タグ管理で編集。	도구 → 태그 센터에서 AI 태그를 수정하세요.
+名称翻译    	Translated name    	翻訳名    	번역명    
+自动别名    	Auto aliases    	自動別名    	자동 별칭    
+自定义别名  ·  当前使用自动匹配	Custom aliases · Automatic matching active	別名 · 自動照合中	별칭 · 자동 적용 중
+自定义别名  ·  当前使用个人修正	Custom aliases · Personal edits active	別名 · 個人設定中	별칭 · 사용자 설정 중
+空格或逗号分隔。个人搜索词不会修改原名或描述标签。	Spaces or commas. Names and tags stay unchanged.	空白・カンマ区切り。原名とタグは変更しません。	공백 또는 쉼표로 구분. 원명과 태그는 유지됩니다.
+空格或逗号分隔。保存后替代名称翻译与自动别名，留空可停用两者。	Spaces or commas. Replaces auto terms. Leave blank to disable.	空白・カンマ区切り。自動翻訳と別名を置換。空欄で無効。	공백 또는 쉼표로 구분. 자동 번역과 별칭 대체. 비우면 해제.
+原名、作者、MOD 和类别仍可搜索。标签有误请用「编辑类别」。	Original names, authors, MODs and categories remain searchable.	原名・作者・MOD・分類で引き続き検索できます。	원명, 제작자, MOD, 분류는 계속 검색할 수 있습니다.
+恢复自动	Restore auto	自動に戻す	자동 복원
+@管理	Manage	管理	관리
+@场景	Scenes	シーン	장면
+@家具	Furniture	家具	가구
+@生活杂物	Everyday items	生活雑貨	생활용품
+@武器与载具	Weapons & vehicles	武器・乗り物	무기 및 탈것
+@特效与辅助	Effects & guides	演出・補助	효과 및 보조
+@角色配饰	Character props	キャラ小物	캐릭터 소품
+@配饰	Accessories	アクセサリー	액세서리
+@H道具	Adult props	成人向け	성인용 소품
+@风格	Style	スタイル	스타일
+@主题	Theme	テーマ	테마
+@场景/建筑结构	Scenes/Structures	シーン/建造物	장면/건축 구조물
+@场景/整景房间	Scenes/Rooms & sets	シーン/部屋・セット	장면/방 및 세트
+@场景/自然植被	Scenes/Plants	シーン/植物	장면/식물
+@场景/地形天空水体	Scenes/Terrain, sky & water	シーン/地形・空・水	장면/지형, 하늘 및 물
+@场景/舞台布景	Scenes/Stage sets	シーン/舞台装置	장면/무대 장치
+@家具/桌椅沙发	Furniture/Tables & seating	家具/机・椅子・ソファ	가구/테이블 및 의자
+@家具/床榻	Furniture/Beds	家具/ベッド	가구/침대
+@家具/柜架	Furniture/Storage	家具/棚・収納	가구/수납장
+@家具/灯具	Furniture/Lights	家具/照明	가구/조명
+@家具/厨卫设施	Furniture/Kitchen & bath	家具/水回り	가구/주방 및 욕실
+@家具/布艺地毯	Furniture/Fabrics & rugs	家具/布・敷物	가구/직물 및 카펫
+@生活杂物/饮食餐具	Everyday items/Food & tableware	生活雑貨/飲食・食器	생활용품/음식 및 식기
+@生活杂物/装饰摆件	Everyday items/Decor	生活雑貨/置物	생활용품/장식품
+@生活杂物/电子家电	Everyday items/Electronics	生活雑貨/家電	생활용품/전자제품
+@生活杂物/书籍文具	Everyday items/Books & stationery	生活雑貨/本・文具	생활용품/서적 및 문구
+@生活杂物/箱包容器	Everyday items/Bags & containers	生活雑貨/鞄・容器	생활용품/가방 및 용기
+@生活杂物/日用小物	Everyday items/Daily essentials	生活雑貨/日用品	생활용품/생활 소품
+@生活杂物/健身器材	Everyday items/Exercise equipment	生活雑貨/運動器具	생활용품/운동 기구
+@生活杂物/工具	Everyday items/Tools	生活雑貨/工具	생활용품/공구
+@生活杂物/食材	Everyday items/Ingredients	生活雑貨/食材	생활용품/식재료
+@武器与载具/冷兵器	Weapons & vehicles/Melee	武器・乗り物/近接武器	무기 및 탈것/근접 무기
+@武器与载具/热兵器科幻	Weapons & vehicles/Firearms & sci-fi	武器・乗り物/銃・SF武器	무기 및 탈것/총기 및 SF 무기
+@武器与载具/护具盾牌	Weapons & vehicles/Armor & shields	武器・乗り物/防具・盾	무기 및 탈것/방어구 및 방패
+@武器与载具/载具交通	Weapons & vehicles/Vehicles	武器・乗り物/乗り物	무기 및 탈것/탈것
+@武器与载具/武器配件与弹药	Weapons & vehicles/Weapon parts & ammo	武器・乗り物/武器部品・弾薬	무기 및 탈것/무기 부품 및 탄약
+@武器与载具/载具部件	Weapons & vehicles/Vehicle parts	武器・乗り物/乗り物部品	무기 및 탈것/차량 부품
+@特效与辅助/音效	Effects & guides/Sound effects	演出・補助/効果音	효과 및 보조/효과음
+@特效与辅助/语音	Effects & guides/Voices	演出・補助/ボイス	효과 및 보조/음성
+@特效与辅助/环境声	Effects & guides/Ambience	演出・補助/環境音	효과 및 보조/환경음
+@特效与辅助/光效粒子	Effects & guides/Light & particles	演出・補助/光・粒子	효과 및 보조/빛 및 입자
+@特效与辅助/烟雾液体	Effects & guides/Smoke & fluids	演出・補助/煙・液体	효과 및 보조/연기 및 액체
+@特效与辅助/文字漫画符号	Effects & guides/Text & comics	演出・補助/文字・漫画記号	효과 및 보조/글자 및 만화 기호
+@特效与辅助/几何与构图辅助	Effects & guides/Shapes & guides	演出・補助/図形・構図補助	효과 및 보조/도형 및 구도 보조
+@角色配饰/手持小物	Character props/Handheld props	キャラ小物/手持ち小物	캐릭터 소품/손 소품
+@角色配饰/散落衣物配件	Character props/Loose clothing	キャラ小物/脱いだ衣類	캐릭터 소품/벗어 둔 옷
+@角色配饰/姿势与参考	Character props/Poses & reference	キャラ小物/ポーズ・資料	캐릭터 소품/포즈 및 참고
+@角色配饰/角色与生物模型	Character props/Characters & creatures	キャラ小物/人物・生物	캐릭터 소품/인물 및 생물
+@H道具/情趣玩具	Adult props/Adult toys	成人向け/大人のおもちゃ	성인용 소품/성인용품
+@H道具/束缚拘束	Adult props/Restraints	成人向け/拘束具	성인용 소품/구속구
+@H道具/互动器械	Adult props/Devices	成人向け/装置	성인용 소품/기구
+@H道具/体液与分泌物	Adult props/Body fluids	成人向け/体液	성인용 소품/체액
+@H道具/身体部位模型	Adult props/Body models	成人向け/身体パーツ模型	성인용 소품/신체 모형
+@风格/现代	Style/Modern	スタイル/現代	스타일/현대
+@风格/日式和风	Style/Japanese	スタイル/和風	스타일/일본풍
+@风格/欧式古典	Style/Classic European	スタイル/欧風古典	스타일/유럽 고전
+@风格/中式	Style/Chinese	スタイル/中華風	스타일/중국풍
+@风格/科幻赛博	Style/Sci-fi & cyber	スタイル/SF・サイバー	스타일/SF 및 사이버
+@风格/奇幻中世纪	Style/Fantasy & medieval	スタイル/幻想・中世	스타일/판타지 및 중세
+@主题/校园	Theme/School	テーマ/学校	테마/학교
+@主题/居家	Theme/Home	テーマ/家庭	테마/가정
+@主题/商业街景	Theme/Shopping streets	テーマ/商店街	테마/상점가
+@主题/医疗	Theme/Medical	テーマ/医療	테마/의료
+@主题/野外自然	Theme/Outdoors	テーマ/自然	테마/야외
+@场景/道路标识	Scenes/Road signs	シーン/道路標識	장면/도로 표지판
+@场景/供电设施	Scenes/Power systems	シーン/電力設備	장면/전력 설비
+@生活杂物/乐器与配件	Everyday items/Musical instruments	生活雑貨/楽器・付属品	생활용품/악기 및 부속품
+@武器与载具/机甲	Weapons & vehicles/Mecha	武器・乗り物/メカ	무기 및 탈것/메카
+@特效与辅助/动画控制	Effects & guides/Animation controls	演出・補助/アニメ制御	효과 및 보조/애니메이션 제어
+@特效与辅助/贴花与标记	Effects & guides/Decals & marks	演出・補助/デカール・印	효과 및 보조/데칼 및 표시
+@配饰/头部装饰	Accessories/Head ornaments	アクセサリー/頭飾り	액세서리/머리 장식
+@配饰/发饰	Accessories/Hair ornaments	アクセサリー/髪飾り	액세서리/헤어 장식
+@配饰/面部装饰	Accessories/Face ornaments	アクセサリー/顔飾り	액세서리/얼굴 장식
+@配饰/颈饰	Accessories/Neckwear	アクセサリー/首飾り	액세서리/목 장식
+@配饰/躯干与背饰	Accessories/Torso & back	アクセサリー/胴・背中	액세서리/몸통 및 등
+@配饰/腰饰	Accessories/Waist	アクセサリー/腰	액세서리/허리
+@配饰/手臂与腕饰	Accessories/Arms & wrists	アクセサリー/腕・手首	액세서리/팔 및 손목
+@配饰/手部与手持	Accessories/Hands & held items	アクセサリー/手・手持ち	액세서리/손 및 소지품
+@配饰/腿部与足饰	Accessories/Legs & feet	アクセサリー/脚・足	액세서리/다리 및 발
+@配饰/胯部装饰	Accessories/Hip ornaments	アクセサリー/股飾り	액세서리/골반 장식
+@配饰/眼镜与眼罩	Accessories/Glasses & eye patches	アクセサリー/眼鏡・眼帯	액세서리/안경 및 안대
+@配饰/耳饰	Accessories/Earrings	アクセサリー/耳飾り	액세서리/귀 장식
+@配饰/耳机与通讯	Accessories/Headsets & comms	アクセサリー/ヘッドホン・通信	액세서리/헤드셋 및 통신
+@配饰/帽子与头盔	Accessories/Hats & helmets	アクセサリー/帽子・ヘルメット	액세서리/모자 및 헬멧
+@配饰/角与兽耳	Accessories/Horns & animal ears	アクセサリー/角・獣耳	액세서리/뿔 및 동물 귀
+@配饰/光环	Accessories/Halos	アクセサリー/光輪	액세서리/후광
+@配饰/发型与发片	Accessories/Hair & extensions	アクセサリー/髪型・付け毛	액세서리/머리 및 붙임머리
+@配饰/面罩与口罩	Accessories/Masks	アクセサリー/仮面・マスク	액세서리/가면 및 마스크
+@配饰/翅膀	Accessories/Wings	アクセサリー/翼	액세서리/날개
+@配饰/尾巴	Accessories/Tails	アクセサリー/尻尾	액세서리/꼬리
+@配饰/背包与提包	Accessories/Bags & backpacks	アクセサリー/鞄・リュック	액세서리/가방 및 배낭
+@配饰/披风与围披	Accessories/Capes & shawls	アクセサリー/マント・肩掛け	액세서리/망토 및 숄
+@配饰/手套与指饰	Accessories/Gloves & rings	アクセサリー/手袋・指輪	액세서리/장갑 및 반지
+@配饰/鞋靴	Accessories/Footwear	アクセサリー/靴・ブーツ	액세서리/신발 및 부츠
+@配饰/服装部件	Accessories/Clothing parts	アクセサリー/衣装部品	액세서리/의상 부품
+@配饰/盔甲与机械部件	Accessories/Armor & machinery	アクセサリー/鎧・機械部品	액세서리/갑옷 및 기계 부품
+@配饰/手持装备	Accessories/Handheld gear	アクセサリー/手持ち装備	액세서리/휴대 장비
+@配饰/装饰与特效	Accessories/Decor & effects	アクセサリー/装飾・エフェクト	액세서리/장식 및 효과
+@配饰/身体部件	Accessories/Body parts	アクセサリー/身体パーツ	액세서리/신체 부위
+@配饰/其他穿戴件	Accessories/Other wearables	アクセサリー/その他の装着品	액세서리/기타 착용품
+@管理/常用收藏	Manage/Favorites	管理/お気に入り	관리/즐겨찾기
+@管理/待确认	Manage/To review	管理/要確認	관리/확인 필요
