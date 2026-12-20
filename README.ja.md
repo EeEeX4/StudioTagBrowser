@@ -33,10 +33,12 @@
 
 標準アイテム用のサムネイルを導入した環境で撮影しました。画像をクリックすると原寸で表示できます。
 
-| 「椅子」で検索 | アイテムの詳細と分類 |
-| --- | --- |
-| ![「椅子」で検索](docs/screenshots/search-ja.png) | ![アイテムの詳細と分類](docs/screenshots/details-ja.png) |
+**アイテムの詳細と分類**
+
+![アイテムの詳細と分類](docs/screenshots/details-ja.png)
+
 | 必要なときだけ生成する高解像度プレビュー | 操作できる 3D ビューアー |
+| --- | --- |
 | ![必要なときだけ生成する高解像度プレビュー](docs/screenshots/hd-ja.png) | ![操作できる 3D ビューアー](docs/screenshots/model-ja.png) |
 
 ## 謝辞

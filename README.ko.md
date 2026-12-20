@@ -33,10 +33,12 @@
 
 기본 아이템 썸네일을 설치한 환경에서 촬영했습니다. 이미지를 클릭하면 원본 크기로 볼 수 있습니다.
 
-| 「椅子」로 의자 검색 | 아이템 상세 정보와 분류 |
-| --- | --- |
-| ![「椅子」로 의자 검색](docs/screenshots/search-ko.png) | ![아이템 상세 정보와 분류](docs/screenshots/details-ko.png) |
+**아이템 상세 정보와 분류**
+
+![아이템 상세 정보와 분류](docs/screenshots/details-ko.png)
+
 | 필요할 때 생성하는 고해상도 미리보기 | 마우스로 조작하는 3D 뷰어 |
+| --- | --- |
 | ![필요할 때 생성하는 고해상도 미리보기](docs/screenshots/hd-ko.png) | ![마우스로 조작하는 3D 뷰어](docs/screenshots/model-ko.png) |
 
 ## 감사의 글

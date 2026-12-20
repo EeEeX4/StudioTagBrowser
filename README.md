@@ -33,10 +33,12 @@ The game, MODs, dependencies and extra thumbnail libraries are not included. Exi
 
 Captured in CharaStudio with stock thumbnail support installed. Click an image for the full frame.
 
-| Searching for chairs with 椅子 | Item details and categories |
-| --- | --- |
-| ![Searching for chairs with 椅子](docs/screenshots/search-en.png) | ![Item details and categories](docs/screenshots/details-en.png) |
+**Item details and categories**
+
+![Item details and categories](docs/screenshots/details-en.png)
+
 | On-demand HD preview | Interactive 3D viewer |
+| --- | --- |
 | ![On-demand HD preview](docs/screenshots/hd-en.png) | ![Interactive 3D viewer](docs/screenshots/model-en.png) |
 
 ## Acknowledgements
